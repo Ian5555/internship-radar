@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:55:39.483104+00:00",
+  "generated_at": "2026-11-29T21:18:20.106069+00:00",
   "count": 120,
   "matches": [
     {
@@ -1635,23 +1635,6 @@
       "category": "Product"
     },
     {
-      "company": "zebra",
-      "title": "2027 Summer Internship (US) - Product Management",
-      "location": "Lincolnshire, IL",
-      "date": "2026-11-23",
-      "url": "https://applyguy.ai/jobs?company=zebra&job=094aa21f-a5c4-436b-86fd-ba7173dfebf4&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Zebra Technologies",
       "title": "Product Management Intern",
       "location": "Lincolnshire, IL",
@@ -1839,21 +1822,6 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Adobe",
-      "title": "Technical Support Consultant Intern",
-      "location": "San Jose, CA",
-      "date": "2026-10-29",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "support ops match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Support Ops"
-    },
-    {
       "company": "Allen Lund Company",
       "title": "Customer Service Systems and Process Audit Intern",
       "location": "Orlando, FL",
@@ -1875,6 +1843,36 @@
       "date": "2026-11-03",
       "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016065",
       "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Arcesium",
+      "title": "Technology Operations Intern",
+      "location": "NYC",
+      "date": "2026-11-11",
+      "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "support ops match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Support Ops"
+    },
+    {
+      "company": "Arch Capital Group",
+      "title": "Originations Portal IT Intern",
+      "location": "Greensboro, NC",
+      "date": "2026-11-03",
+      "url": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Originations-Portal-IT-Intern_R26_1135",
+      "description": "Software",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 40,
       "reasons": [

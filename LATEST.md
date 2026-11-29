@@ -1,6 +1,6 @@
 # Latest Internship Radar
 
-Last refreshed: **2026-11-28 20:55 UTC**
+Last refreshed: **2026-11-29 21:18 UTC**
 
 Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive location boosts; corporate IT, QA/testing, systems/support, analyst, IT risk/audit, and consulting roles outrank generic product/data roles.
 
@@ -110,7 +110,6 @@ Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive locati
 | **44** | NVIDIA | Product Management MBA Intern, GenAI Data Strategy - Summer 2027 | Santa Clara, CA | Product | 2026-11-25 | NEW | [Apply](https://applyguy.ai/jobs?company=NVIDIA&job=d627a43c-72b0-469e-8d73-6b3459668534&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | Sec | Product Management Tools and Automation Intern | 6555 Excellence Way, TX | Product | 2026-11-20 | NEW | [Apply](https://applyguy.ai/jobs?company=Sec&job=0ea0e2d4-3ad1-4e0f-884b-64f9f1bbb9d0&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | Walmart | MBA Product Manager Intern - MBA | Bentonville, AR | Product | 2026-11-20 | NEW | [Apply](https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166) | SimplifyJobs Summer 2027 Internships |
-| **44** | zebra | 2027 Summer Internship (US) - Product Management | Lincolnshire, IL | Product | 2026-11-23 | NEW | [Apply](https://applyguy.ai/jobs?company=zebra&job=094aa21f-a5c4-436b-86fd-ba7173dfebf4&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | Zebra Technologies | Product Management Intern | Lincolnshire, IL | Product | 2026-11-23 | NEW | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660) | SimplifyJobs Summer 2027 Internships |
 | **42** | Badger Meter | Business Analyst Intern | Milwaukee, WI | Analyst | 2026-11-23 | NEW | [Apply](https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analytics-Intern_4677) | SimplifyJobs Summer 2027 Internships |
 | **42** | BGE | Business Analyst Intern - GIS | Oakbrook Terrace, IL | Analyst | 2026-11-17 | NEW | [Apply](https://careers.bge.com/jobs/34737?icims=1&lang=en-us) | SimplifyJobs Summer 2027 Internships |
@@ -123,8 +122,9 @@ Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive locati
 | **42** | Marriott Vacations Worldwide | Corporate Information Technology Intern | Orlando, FL | Corporate It | 2026-11-02 | Recent | [Apply](https://mymvw.wd5.myworkdayjobs.com/mvw/job/MVW-Headquarters/Corporate-Intern-Information-Technology_JR95562) | SimplifyJobs Summer 2027 Internships |
 | **42** | Method | Product Management Intern | Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada | Product | 2026-11-20 | NEW | [Apply](https://job-boards.greenhouse.io/method/jobs/8207585003) | SimplifyJobs Summer 2027 Internships |
 | **42** | Trimble | Hardware/Software Testing Intern | Westminster, CO | Qa Testing | 2026-11-03 | Recent | [Apply](https://applyguy.ai/jobs?company=Trimble&job=58480e1d-50a8-487c-abe6-908ee514c750&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
-| **40** | Adobe | Technical Support Consultant Intern | San Jose, CA | Support Ops | 2026-10-29 | Recent | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Technical-Support-Consultant_R172785) | SimplifyJobs Summer 2027 Internships |
 | **40** | Allen Lund Company | Customer Service Systems and Process Audit Intern | Orlando, FL | Corporate It | 2026-11-10 | Recent | [Apply](https://allenlundcompany.applytojob.com/apply/At334EGZh0/Customer-Service-Systems-Intern) | SimplifyJobs Summer 2027 Internships |
 | **40** | American Express | Cybersecurity AI Engineer Intern - Enterprise Technology Services | Phoenix, AZ | Corporate It | 2026-11-03 | Recent | [Apply](https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016065) | SimplifyJobs Summer 2027 Internships |
+| **40** | Arcesium | Technology Operations Intern | NYC | Support Ops | 2026-11-11 | Recent | [Apply](https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007) | SimplifyJobs Summer 2027 Internships |
+| **40** | Arch Capital Group | Originations Portal IT Intern | Greensboro, NC | Corporate It | 2026-11-03 | Recent | [Apply](https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Originations-Portal-IT-Intern_R26_1135) | SimplifyJobs Summer 2027 Internships |
 
 > Discovery feed only. Verify that the employer posting is still open and that you meet its requirements before applying.
