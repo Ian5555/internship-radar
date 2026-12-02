@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T03:53:20.755105+00:00",
+  "generated_at": "2026-12-02T11:49:09.591412+00:00",
   "count": 120,
   "matches": [
     {
@@ -49,23 +49,6 @@
         "Summer 2027"
       ],
       "category": "Corporate It"
-    },
-    {
-      "company": "Statestreet",
-      "title": "State Street Product Management Team - Business Analyst - Summer Internship 2027",
-      "location": "Boston, MA",
-      "date": "2026-11-20",
-      "url": "https://applyguy.ai/jobs?company=Statestreet&job=5eda6e33-2b44-4158-a13c-342fabeff8b7&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 78,
-      "reasons": [
-        "analyst match",
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
     },
     {
       "company": "CVS Health",
@@ -241,13 +224,29 @@
       "category": "Corporate It"
     },
     {
-      "company": "Unum Group",
-      "title": "IT Intern",
-      "location": "Chattanooga, TN, Columbia, SC, Portland, ME",
-      "date": "2026-11-17",
-      "url": "http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795",
-      "description": "Software",
+      "company": "Sanofi",
+      "title": "Manufacturing Science and Technology Intern",
+      "location": "Swiftwater, PA",
+      "date": "2026-12-01",
+      "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
+      "description": "AI/ML/Data",
       "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 64,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Tmobile",
+      "title": "Summer 2027 Site Reliability Engineering, Supply Chain Technology Internship",
+      "location": "Atlanta, GA",
+      "date": "2026-12-01",
+      "url": "https://applyguy.ai/jobs?company=Tmobile&job=0b56150a-9563-4dde-b637-6b512d0f374a&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
       "score": 64,
       "reasons": [
         "corporate it match",
@@ -353,6 +352,23 @@
       "category": "Corporate It"
     },
     {
+      "company": "Lennox International",
+      "title": "Product Management Intern",
+      "location": "Richardson, TX",
+      "date": "2026-12-01",
+      "url": "https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 58,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Megger",
       "title": "Product Manager Intern",
       "location": "Dallas, TX",
@@ -368,6 +384,22 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
+    },
+    {
+      "company": "Unum Group",
+      "title": "IT Intern",
+      "location": "Chattanooga, TN, Columbia, SC, Portland, ME",
+      "date": "2026-11-17",
+      "url": "http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 58,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Citizens Financial Group",
@@ -978,6 +1010,21 @@
       "category": "Product"
     },
     {
+      "company": "Kla",
+      "title": "Software Quality Engineering Intern",
+      "location": "Milpitas, CA",
+      "date": "2026-12-01",
+      "url": "https://applyguy.ai/jobs?company=Kla&job=a4674d00-a21a-46e6-94a6-2f5aba3146e8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 50,
+      "reasons": [
+        "qa testing match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
       "company": "LabCorp",
       "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
       "location": "Remote in USA",
@@ -1100,6 +1147,21 @@
         "Summer 2027"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "Tokio Marine North America Services",
+      "title": "Information Technology Intern",
+      "location": "Bala Cynwyd, PA",
+      "date": "2026-12-01",
+      "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Tokyo Electron",
@@ -1273,23 +1335,6 @@
       "category": "Product"
     },
     {
-      "company": "Gaig",
-      "title": "Technical Product Management Intern - Summer 2027",
-      "location": "Cincinnati, OH",
-      "date": "2026-11-17",
-      "url": "https://applyguy.ai/jobs?company=Gaig&job=1df4eac2-4bf0-4d9b-b419-7167738e21c3&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Goldman Sachs",
       "title": "AWM Product Management Analyst Intern",
       "location": "Dallas, TX",
@@ -1301,23 +1346,6 @@
       "reasons": [
         "product match",
         "DFW / North Texas",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Great American Insurance Company",
-      "title": "Technical Product Management Intern - Summer 2027",
-      "location": "Cincinnati, OH",
-      "date": "2026-11-17",
-      "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
       "category": "Product"
@@ -1338,12 +1366,12 @@
       "category": "Analyst"
     },
     {
-      "company": "McKesson",
-      "title": "CMM Technology Intern",
-      "location": "Columbus, OH",
-      "date": "2026-11-17",
-      "url": "https://mckesson.wd3.myworkdayjobs.com/sourcer_on_req/job/USA-OH-Columbus/CMM-Technology-Intern---Summer-2027_JR0157549",
-      "description": "Software",
+      "company": "Micron Technology",
+      "title": "Mask Technology Intern",
+      "location": "Boise, ID",
+      "date": "2026-12-01",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347",
+      "description": "Hardware",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 46,
       "reasons": [
@@ -1416,12 +1444,29 @@
       "category": "Corporate It"
     },
     {
-      "company": "apexanalytix",
-      "title": "Product Management (DevOps) Intern - Summer 2027",
-      "location": "Greensboro, NC",
-      "date": "2026-11-17",
-      "url": "https://applyguy.ai/jobs?company=apexanalytix&job=b48e74dc-a6f5-4fbe-8a60-b601d86199d2&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
+      "company": "Adobe",
+      "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
+      "location": "SF, San Jose, CA",
+      "date": "2026-12-01",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Blueorigin",
+      "title": "Summer 2027 TeraWave Product Management Internship - MBA",
+      "location": "Kent, WA",
+      "date": "2026-12-01",
+      "url": "https://applyguy.ai/jobs?company=Blueorigin&job=962a6f06-8ad2-4de7-992e-2b0b7b5876fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
       "reasons": [
@@ -1552,23 +1597,6 @@
       "category": "Analyst"
     },
     {
-      "company": "Lucid Software",
-      "title": "Product Management Internship - Summer 2027",
-      "location": "Salt Lake City, UT",
-      "date": "2026-11-18",
-      "url": "https://applyguy.ai/jobs?company=Lucid+Software&job=11880bd9-6674-4be6-b919-c2ffe268b4d6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Minitab",
       "title": "Software Quality Engineer Intern",
       "location": "State College, PA",
@@ -1657,21 +1685,6 @@
       "location": "Milwaukee, WI",
       "date": "2026-11-23",
       "url": "https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analytics-Intern_4677",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
-      "company": "BGE",
-      "title": "Business Analyst Intern - GIS",
-      "location": "Oakbrook Terrace, IL",
-      "date": "2026-11-17",
-      "url": "https://careers.bge.com/jobs/34737?icims=1&lang=en-us",
       "description": "AI/ML/Data",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 42,
@@ -1859,21 +1872,6 @@
       "location": "Orlando, FL",
       "date": "2026-11-10",
       "url": "https://allenlundcompany.applytojob.com/apply/At334EGZh0/Customer-Service-Systems-Intern",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "American Express",
-      "title": "Cybersecurity AI Engineer Intern - Enterprise Technology Services",
-      "location": "Phoenix, AZ",
-      "date": "2026-11-03",
-      "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016065",
       "description": "AI/ML/Data",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 40,
