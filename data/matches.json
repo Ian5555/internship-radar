@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T11:49:09.591412+00:00",
+  "generated_at": "2026-12-03T15:52:56.239207+00:00",
   "count": 120,
   "matches": [
     {
@@ -47,6 +47,22 @@
         "corporate it match",
         "DFW / North Texas",
         "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Texas Capital Bank",
+      "title": "Technology Intern",
+      "location": "Richardson, TX",
+      "date": "2026-12-02",
+      "url": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers/job/Richardson-TX/XMLNAME-2027-Technology-Intern_JR106385-1",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 78,
+      "reasons": [
+        "corporate it match",
+        "DFW / North Texas",
+        "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
     },
@@ -809,21 +825,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Mom's Meals",
-      "title": "Software Quality Assurance (QA) Intern",
-      "location": "Ankeny, IA",
-      "date": "2026-11-18",
-      "url": "https://applyguy.ai/jobs?company=Mom%27s+Meals&job=4736f928-b285-40bb-8347-dbbf40d22b97&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 52,
-      "reasons": [
-        "qa testing match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "Nationwide",
       "title": "Technology Intern",
       "location": "Des Moines, IA, Scottsdale, AZ, Columbus, OH",
@@ -1366,6 +1367,21 @@
       "category": "Analyst"
     },
     {
+      "company": "M&T Bank",
+      "title": "Technology Intern",
+      "location": "Buffalo, NY",
+      "date": "2026-12-02",
+      "url": "https://mtb.wd5.myworkdayjobs.com/Campus/job/Buffalo-NY/Technology-Intern---Summer-2027_R92627",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "Micron Technology",
       "title": "Mask Technology Intern",
       "location": "Boise, ID",
@@ -1379,6 +1395,21 @@
         "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Mom's Meals",
+      "title": "Software Quality Assurance (QA) Intern",
+      "location": "Ankeny, IA",
+      "date": "2026-11-18",
+      "url": "https://applyguy.ai/jobs?company=Mom%27s+Meals&job=4736f928-b285-40bb-8347-dbbf40d22b97&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "qa testing match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Qa Testing"
     },
     {
       "company": "Qorvo",
@@ -1773,21 +1804,6 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Marriott Vacations Worldwide",
-      "title": "Corporate Information Technology Intern",
-      "location": "Orlando, FL",
-      "date": "2026-11-02",
-      "url": "https://mymvw.wd5.myworkdayjobs.com/mvw/job/MVW-Headquarters/Corporate-Intern-Information-Technology_JR95562",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Method",
       "title": "Product Management Intern",
       "location": "Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada",
@@ -1833,21 +1849,6 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
-    },
-    {
-      "company": "Trimble",
-      "title": "Hardware/Software Testing Intern",
-      "location": "Westminster, CO",
-      "date": "2026-11-03",
-      "url": "https://applyguy.ai/jobs?company=Trimble&job=58480e1d-50a8-487c-abe6-908ee514c750&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "qa testing match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Qa Testing"
     },
     {
       "company": "Addepar",
