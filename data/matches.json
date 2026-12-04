@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T15:52:56.239207+00:00",
+  "generated_at": "2026-12-04T21:29:30.297529+00:00",
   "count": 120,
   "matches": [
     {
@@ -65,6 +65,24 @@
         "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Tanium",
+      "title": "Product Management Intern \u2013\u00a0Summer 2027",
+      "location": "Addison, TX",
+      "date": "2026-12-04",
+      "url": "https://applyguy.ai/jobs?company=Tanium&job=2b5fcc10-7803-4eb1-b331-84655529bd3b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 76,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "CVS Health",
@@ -178,22 +196,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Lucid Motors",
-      "title": "Intern, Software QA Engineer, Infotainment, Summer 2027",
-      "location": "Newark, CA",
-      "date": "2026-11-19",
-      "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=dbbc9d6b-ff79-4b3a-9a31-e9fdb3c11234&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 66,
-      "reasons": [
-        "qa testing match",
-        "Summer 2027",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "PNC Financial Services",
       "title": "Technology Intern",
       "location": "Cleveland, OH, Birmingham, AL, Dallas, TX, Pittsburgh, PA, Phoenix, AZ, Denver, CO",
@@ -287,24 +289,6 @@
       "category": "Analyst"
     },
     {
-      "company": "Highmark Health",
-      "title": "Product Management and Development Intern",
-      "location": "New Mexico, Washington, Kansas, Pennsylvania, North Dakota, Oregon, Delaware, Iowa, California, Washington, DC, Vermont, Wyoming, Connecticut, Texas, Montana, Florida, New Hampshire, Nevada, South Carolina, South Dakota, Georgia, Arizona, Mississippi, Tennessee, Virginia, Arkansas, Minnesota, Colorado, Nebraska, Rhode Island, Utah, Kentucky, West Virginia, NYC, Maryland, Hawaii, Wisconsin, Maine, Massachusetts, North Carolina, Oklahoma, Missouri, Ohio, New Jersey, Indiana, Louisiana, Alaska, Michigan, Illinois, Alabama, Idaho",
-      "date": "2026-11-19",
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 62,
-      "reasons": [
-        "product match",
-        "Texas",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "McKesson",
       "title": "Business Analyst Intern - Product Performance",
       "location": "Irving, TX",
@@ -318,6 +302,22 @@
         "DFW / North Texas"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "Lucid Motors",
+      "title": "Intern, Software QA Engineer, Infotainment, Summer 2027",
+      "location": "Newark, CA",
+      "date": "2026-11-19",
+      "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=dbbc9d6b-ff79-4b3a-9a31-e9fdb3c11234&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 60,
+      "reasons": [
+        "qa testing match",
+        "Summer 2027",
+        "recent: posted <=30 days"
+      ],
+      "category": "Qa Testing"
     },
     {
       "company": "Cardinal Health",
@@ -368,11 +368,11 @@
       "category": "Corporate It"
     },
     {
-      "company": "Lennox International",
+      "company": "Honeywell",
       "title": "Product Management Intern",
       "location": "Richardson, TX",
-      "date": "2026-12-01",
-      "url": "https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false",
+      "date": "2026-12-03",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
       "description": "Product",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 58,
@@ -385,13 +385,13 @@
       "category": "Product"
     },
     {
-      "company": "Megger",
-      "title": "Product Manager Intern",
-      "location": "Dallas, TX",
-      "date": "2026-11-19",
-      "url": "https://applyguy.ai/jobs?company=Megger&job=6eaa9613-bad5-40a6-9b58-0a2a019265f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "company": "Lennox International",
+      "title": "Product Management Intern",
+      "location": "Richardson, TX",
+      "date": "2026-12-01",
+      "url": "https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false",
       "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
+      "source": "SimplifyJobs Summer 2027 Internships",
       "score": 58,
       "reasons": [
         "product match",
@@ -432,6 +432,24 @@
         "generic data-role penalty"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Highmark Health",
+      "title": "Product Management and Development Intern",
+      "location": "New Mexico, Washington, Kansas, Pennsylvania, North Dakota, Oregon, Delaware, Iowa, California, Washington, DC, Vermont, Wyoming, Connecticut, Texas, Montana, Florida, New Hampshire, Nevada, South Carolina, South Dakota, Georgia, Arizona, Mississippi, Tennessee, Virginia, Arkansas, Minnesota, Colorado, Nebraska, Rhode Island, Utah, Kentucky, West Virginia, NYC, Maryland, Hawaii, Wisconsin, Maine, Massachusetts, North Carolina, Oklahoma, Missouri, Ohio, New Jersey, Indiana, Louisiana, Alaska, Michigan, Illinois, Alabama, Idaho",
+      "date": "2026-11-19",
+      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 56,
+      "reasons": [
+        "product match",
+        "Texas",
+        "Summer 2027",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "Wells Fargo",
@@ -823,6 +841,23 @@
         "Summer 2027"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Megger",
+      "title": "Product Manager Intern",
+      "location": "Dallas, TX",
+      "date": "2026-11-19",
+      "url": "https://applyguy.ai/jobs?company=Megger&job=6eaa9613-bad5-40a6-9b58-0a2a019265f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "Nationwide",
@@ -1367,6 +1402,21 @@
       "category": "Analyst"
     },
     {
+      "company": "iCapital Network",
+      "title": "Pre-Investments Technology Intern",
+      "location": "NYC",
+      "date": "2026-12-03",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "M&T Bank",
       "title": "Technology Intern",
       "location": "Buffalo, NY",
@@ -1428,22 +1478,6 @@
       "category": "Product"
     },
     {
-      "company": "Rheem",
-      "title": "Commercial Product Management Intern",
-      "location": "Lewisville, TX, Fort Smith, AR",
-      "date": "2026-04-07",
-      "url": "https://hdde.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/3886",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "State Farm",
       "title": "Technology Product Analyst Intern - Innovation Group",
       "location": "Tempe, AZ, Dunwoody, GA, Richardson, TX, Bloomington, IL",
@@ -1458,6 +1492,21 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
+    },
+    {
+      "company": "Waters",
+      "title": "IT Intern - AI Center of Excellence",
+      "location": "Milford, MA",
+      "date": "2026-12-03",
+      "url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Waters Corporation",
@@ -1548,40 +1597,6 @@
       "location": "Los Angeles, CA",
       "date": "2026-11-23",
       "url": "https://applyguy.ai/jobs?company=First+Resonance&job=caf2a375-b99c-4d78-a9c4-aa515abcc5ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Fiskars Group",
-      "title": "Product Management Intern",
-      "location": "Middleton, WI",
-      "date": "2026-11-19",
-      "url": "https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Middleton/Product-Management-Intern--Summer-2027-_JR-009520",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Highmarkhealth",
-      "title": "Summer 2027 Product Management and Development Intern",
-      "location": "PA Working at Home Pennsylvania",
-      "date": "2026-11-19",
-      "url": "https://applyguy.ai/jobs?company=Highmarkhealth&job=5fbe7508-ca04-4971-bcc4-17fc5755ec90&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1836,6 +1851,21 @@
       "category": "Analyst"
     },
     {
+      "company": "Northrop Grumman",
+      "title": "Computer Systems Analyst Intern",
+      "location": "Linthicum Heights, MD",
+      "date": "2026-12-03",
+      "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "analyst match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Analyst"
+    },
+    {
       "company": "Signet Jewelers",
       "title": "Business Analyst Intern",
       "location": "Akron, OH",
@@ -1849,38 +1879,6 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
-    },
-    {
-      "company": "Addepar",
-      "title": "Technical Product Management Intern (ADX) - Summer 2027",
-      "location": "New York City, NY",
-      "date": "2026-11-16",
-      "url": "https://applyguy.ai/jobs?company=Addepar&job=364ea8f8-a58b-4cce-8c07-8c0538c000d6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "recent: posted <=30 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Allen Lund Company",
-      "title": "Customer Service Systems and Process Audit Intern",
-      "location": "Orlando, FL",
-      "date": "2026-11-10",
-      "url": "https://allenlundcompany.applytojob.com/apply/At334EGZh0/Customer-Service-Systems-Intern",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
     }
   ],
   "errors": []
