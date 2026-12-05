@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:29:30.297529+00:00",
+  "generated_at": "2026-12-05T21:17:23.617342+00:00",
   "count": 120,
   "matches": [
     {
@@ -1278,51 +1278,6 @@
       "category": "Product"
     },
     {
-      "company": "Calamos Investments",
-      "title": "Information Technology Research Development Intern",
-      "location": "Naperville, IL",
-      "date": "2026-11-20",
-      "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "CAS",
-      "title": "Technology Intern - Application Technology",
-      "location": "Columbus, OH",
-      "date": "2026-11-20",
-      "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=78caa2c6-394a-4c51-b7bd-224461099eda",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "CAS",
-      "title": "Technology Intern - Databases",
-      "location": "Columbus, OH",
-      "date": "2026-11-20",
-      "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Cisco",
       "title": "Customer Experience Product Management Specialist 1 Intern",
       "location": "San Jose, CA, Research Triangle, Durham, NC, Richardson, TX",
@@ -1609,23 +1564,6 @@
       "category": "Product"
     },
     {
-      "company": "iCapital",
-      "title": "Product Management - Summer 2027 Intern",
-      "location": "New York City, NY",
-      "date": "2026-11-20",
-      "url": "https://applyguy.ai/jobs?company=iCapital&job=1bcb0ccf-0ef0-49e6-a9f0-a73e9aeeb12c&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "L.L.Bean",
       "title": "Business Analyst/Data Analyst Intern",
       "location": "Freeport, ME",
@@ -1675,40 +1613,6 @@
       "category": "Product"
     },
     {
-      "company": "Sec",
-      "title": "Product Management Tools and Automation Intern",
-      "location": "6555 Excellence Way, TX",
-      "date": "2026-11-20",
-      "url": "https://applyguy.ai/jobs?company=Sec&job=0ea0e2d4-3ad1-4e0f-884b-64f9f1bbb9d0&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Walmart",
-      "title": "MBA Product Manager Intern - MBA",
-      "location": "Bentonville, AR",
-      "date": "2026-11-20",
-      "url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-MBA-Intern--APD-Product-Manager---MBA_R-2630166",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Zebra Technologies",
       "title": "Product Management Intern",
       "location": "Lincolnshire, IL",
@@ -1739,21 +1643,6 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
-    },
-    {
-      "company": "BorgWarner",
-      "title": "Software Test Intern",
-      "location": "Auburn Hills, MI",
-      "date": "2026-11-05",
-      "url": "https://applyguy.ai/jobs?company=BorgWarner&job=fc7780a3-1ded-45d0-84d9-3a32b368aed2&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "qa testing match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Qa Testing"
     },
     {
       "company": "CVS Health",
@@ -1819,23 +1708,6 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Method",
-      "title": "Product Management Intern",
-      "location": "Remote in USA, Santa Clara, CA, Charlotte, NC, NYC, Remote in Canada",
-      "date": "2026-11-20",
-      "url": "https://job-boards.greenhouse.io/method/jobs/8207585003",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "product match",
-        "Remote",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "National Information Solutions Cooperative (NISC)",
       "title": "Intern - Technical Application Analyst (Financials Software, SQL)",
       "location": "Mandan, ND",
@@ -1879,6 +1751,128 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "Addepar",
+      "title": "Technical Product Management Intern (ADX) - Summer 2027",
+      "location": "New York City, NY",
+      "date": "2026-11-16",
+      "url": "https://applyguy.ai/jobs?company=Addepar&job=364ea8f8-a58b-4cce-8c07-8c0538c000d6&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Allen Lund Company",
+      "title": "Customer Service Systems and Process Audit Intern",
+      "location": "Orlando, FL",
+      "date": "2026-11-10",
+      "url": "https://allenlundcompany.applytojob.com/apply/At334EGZh0/Customer-Service-Systems-Intern",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Arcesium",
+      "title": "Technology Operations Intern",
+      "location": "NYC",
+      "date": "2026-11-11",
+      "url": "https://job-boards.greenhouse.io/arcesiumllc/jobs/5257251007",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "support ops match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Support Ops"
+    },
+    {
+      "company": "Calamos Investments",
+      "title": "Information Technology Research Development Intern",
+      "location": "Naperville, IL",
+      "date": "2026-11-20",
+      "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "CAS",
+      "title": "Technology Intern - Application Technology",
+      "location": "Columbus, OH",
+      "date": "2026-11-20",
+      "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=78caa2c6-394a-4c51-b7bd-224461099eda",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "CAS",
+      "title": "Technology Intern - Databases",
+      "location": "Columbus, OH",
+      "date": "2026-11-20",
+      "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Cintas",
+      "title": "IT Intern \u2013 Engineer - Customer Channels",
+      "location": "Mason, OH",
+      "date": "2026-11-05",
+      "url": "https://careers.cintas.com/job/Mason-IT-Intern-Engineer-Customer-Channels-OH-45040/1448146400/?ats=successfactors",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Deeplocal",
+      "title": "Creative Technology Intern",
+      "location": "Pittsburgh, PA",
+      "date": "2026-11-06",
+      "url": "https://job-boards.greenhouse.io/deeplocal/jobs/8360330",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
     }
   ],
   "errors": []
