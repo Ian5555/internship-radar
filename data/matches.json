@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:17:23.617342+00:00",
+  "generated_at": "2026-12-06T21:17:48.569006+00:00",
   "count": 120,
   "matches": [
     {
@@ -102,22 +102,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Blackhawk Network Holdings",
-      "title": "Technology Intern",
-      "location": "Coppell, TX",
-      "date": "2026-11-05",
-      "url": "https://careers-blackhawknetwork.icims.com/jobs/26866/job?mobile=true&needsRedirect=false",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 72,
-      "reasons": [
-        "corporate it match",
-        "DFW / North Texas",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Air Products",
       "title": "Information Technology/Digital Technology Intern - Infrastructure Services",
       "location": "Allentown, PA",
@@ -162,6 +146,21 @@
         "corporate it match",
         "Texas",
         "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Blackhawk Network Holdings",
+      "title": "Technology Intern",
+      "location": "Coppell, TX",
+      "date": "2026-08-31",
+      "url": "https://blackhawknetwork.jibeapply.com/jobs/26866?icims=1",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 66,
+      "reasons": [
+        "corporate it match",
+        "DFW / North Texas"
       ],
       "category": "Corporate It"
     },
@@ -1140,21 +1139,6 @@
       "category": "Product"
     },
     {
-      "company": "Cotiviti",
-      "title": "Temporary Intern - Business Systems Analyst",
-      "location": "Remote in USA",
-      "date": "2026-04-09",
-      "url": "https://careers-cotiviti.icims.com/jobs/18432/job?mobile=true&needsRedirect=false",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 48,
-      "reasons": [
-        "analyst match",
-        "Remote"
-      ],
-      "category": "Analyst"
-    },
-    {
       "company": "First National Bank",
       "title": "Systems Analyst Intern - Consumer and Commercial Banking Technology",
       "location": "Pittsburgh, PA",
@@ -1845,11 +1829,11 @@
       "category": "Corporate It"
     },
     {
-      "company": "Cintas",
-      "title": "IT Intern \u2013 Engineer - Customer Channels",
-      "location": "Mason, OH",
-      "date": "2026-11-05",
-      "url": "https://careers.cintas.com/job/Mason-IT-Intern-Engineer-Customer-Channels-OH-45040/1448146400/?ats=successfactors",
+      "company": "Deeplocal",
+      "title": "Creative Technology Intern",
+      "location": "Pittsburgh, PA",
+      "date": "2026-11-06",
+      "url": "https://job-boards.greenhouse.io/deeplocal/jobs/8360330",
       "description": "Software",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 40,
@@ -1860,11 +1844,28 @@
       "category": "Corporate It"
     },
     {
-      "company": "Deeplocal",
-      "title": "Creative Technology Intern",
-      "location": "Pittsburgh, PA",
-      "date": "2026-11-06",
-      "url": "https://job-boards.greenhouse.io/deeplocal/jobs/8360330",
+      "company": "Gaig",
+      "title": "Technical Product Management Intern - Summer 2027",
+      "location": "Cincinnati, OH",
+      "date": "2026-11-17",
+      "url": "https://applyguy.ai/jobs?company=Gaig&job=1df4eac2-4bf0-4d9b-b419-7167738e21c3&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Genuine Parts Company",
+      "title": "Technology Intern",
+      "location": "Atlanta, GA",
+      "date": "2026-11-16",
+      "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382",
       "description": "Software",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 40,
