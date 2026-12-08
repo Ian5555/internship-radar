@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:17:48.569006+00:00",
+  "generated_at": "2026-12-08T02:59:12.565072+00:00",
   "count": 120,
   "matches": [
     {
@@ -178,6 +178,22 @@
         "DFW / North Texas"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Draper",
+      "title": "Systems Integration & Test Intern",
+      "location": "Cambridge, MA",
+      "date": "2026-12-07",
+      "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
+      "description": "Hardware",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 66,
+      "reasons": [
+        "qa testing match",
+        "Summer 2027",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Qa Testing"
     },
     {
       "company": "Ernst & Young",
@@ -365,6 +381,23 @@
         "recent: posted <=30 days"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Copart",
+      "title": "Technology Product Analyst Intern",
+      "location": "Dallas, TX",
+      "date": "2026-12-07",
+      "url": "https://applyguy.ai/jobs?company=Copart&job=53da5b91-270e-44f9-a3af-fa3ddb79d49c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 58,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "Honeywell",
@@ -1278,22 +1311,6 @@
       "category": "Product"
     },
     {
-      "company": "Copart",
-      "title": "Technology Product Analyst Intern",
-      "location": "Dallas, TX",
-      "date": "2026-04-24",
-      "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR108712",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Digital Realty",
       "title": "Product Analyst Intern",
       "location": "Dallas, TX",
@@ -1480,11 +1497,11 @@
       "category": "Product"
     },
     {
-      "company": "Blueorigin",
-      "title": "Summer 2027 TeraWave Product Management Internship - MBA",
-      "location": "Kent, WA",
-      "date": "2026-12-01",
-      "url": "https://applyguy.ai/jobs?company=Blueorigin&job=962a6f06-8ad2-4de7-992e-2b0b7b5876fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "company": "Aireon",
+      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
+      "location": "McLean, VA",
+      "date": "2026-12-07",
+      "url": "https://applyguy.ai/jobs?company=Aireon&job=8ff977b8-d8da-4d69-b68c-f71c640a3ef5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1497,17 +1514,17 @@
       "category": "Product"
     },
     {
-      "company": "Electric Power Engineers",
-      "title": "Product Management Intern",
-      "location": "Austin, TX",
-      "date": "2026-11-23",
-      "url": "https://applyguy.ai/jobs?company=Electric+Power+Engineers&job=486de34a-846c-4cd1-bc35-1a6031b315fc&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
+      "company": "Blueorigin",
+      "title": "Summer 2027 TeraWave Product Management Internship - MBA",
+      "location": "Kent, WA",
+      "date": "2026-12-01",
+      "url": "https://applyguy.ai/jobs?company=Blueorigin&job=962a6f06-8ad2-4de7-992e-2b0b7b5876fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
       "reasons": [
         "product match",
-        "Texas",
+        "Summer 2027",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
@@ -1531,11 +1548,11 @@
       "category": "Product"
     },
     {
-      "company": "First Resonance",
-      "title": "Product Management Intern (Summer 2027)",
-      "location": "Los Angeles, CA",
-      "date": "2026-11-23",
-      "url": "https://applyguy.ai/jobs?company=First+Resonance&job=caf2a375-b99c-4d78-a9c4-aa515abcc5ef&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "company": "Iridium Communications Inc.",
+      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
+      "location": "McLean, VA",
+      "date": "2026-12-07",
+      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1546,23 +1563,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "L.L.Bean",
-      "title": "Business Analyst/Data Analyst Intern",
-      "location": "Freeport, ME",
-      "date": "2026-11-06",
-      "url": "https://llbean.wd1.myworkdayjobs.com/llbean_careers/job/Freeport-ME/Business--Data-Analyst-Intern--Summer-2027-_JR11275",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "analyst match",
-        "Summer 2027",
-        "recent: posted <=30 days",
-        "generic data-role penalty"
-      ],
-      "category": "Analyst"
     },
     {
       "company": "Minitab",
@@ -1598,10 +1598,10 @@
     },
     {
       "company": "Zebra Technologies",
-      "title": "Product Management Intern",
-      "location": "Lincolnshire, IL",
-      "date": "2026-11-23",
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660",
+      "title": "Product Management Intern - Gen AI",
+      "location": "Holtsville, NY",
+      "date": "2026-11-30",
+      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
       "description": "Product",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 44,
@@ -1612,21 +1612,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "Badger Meter",
-      "title": "Business Analyst Intern",
-      "location": "Milwaukee, WI",
-      "date": "2026-11-23",
-      "url": "https://badgermeter.wd5.myworkdayjobs.com/US_CareerSite/job/US---WI---Milwaukee-HQ/Business-Analytics-Intern_4677",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
     },
     {
       "company": "CVS Health",
@@ -1675,21 +1660,6 @@
         "generic data-role penalty"
       ],
       "category": "Corporate It"
-    },
-    {
-      "company": "Enovation Controls",
-      "title": "Manufacturing Engineering Test Intern",
-      "location": "Tulsa, OK",
-      "date": "2026-11-06",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648371",
-      "description": "Hardware",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "qa testing match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Qa Testing"
     },
     {
       "company": "National Information Solutions Cooperative (NISC)",
@@ -1829,21 +1799,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Deeplocal",
-      "title": "Creative Technology Intern",
-      "location": "Pittsburgh, PA",
-      "date": "2026-11-06",
-      "url": "https://job-boards.greenhouse.io/deeplocal/jobs/8360330",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Gaig",
       "title": "Technical Product Management Intern - Summer 2027",
       "location": "Cincinnati, OH",
@@ -1867,6 +1822,53 @@
       "date": "2026-11-16",
       "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382",
       "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Great American Insurance Company",
+      "title": "Technical Product Management Intern - Summer 2027",
+      "location": "Cincinnati, OH",
+      "date": "2026-11-17",
+      "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "J.M. Smucker",
+      "title": "Finance Technology Intern",
+      "location": "Orrville, OH",
+      "date": "2026-11-09",
+      "url": "https://smucker.wd5.myworkdayjobs.com/US_External_Careers/job/Orrville-OH/Finance-Technology-Intern--Summer-2027_116135",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Little Caesars Enterprises",
+      "title": "Portfolio IT Intern",
+      "location": "Detroit, MI",
+      "date": "2026-11-12",
+      "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Intern--Portfolio-IT_R9716",
+      "description": "AI/ML/Data",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 40,
       "reasons": [
