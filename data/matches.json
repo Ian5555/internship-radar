@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:06:24.946320+00:00",
+  "generated_at": "2026-12-10T04:10:05.939425+00:00",
   "count": 120,
   "matches": [
     {
@@ -241,22 +241,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "NVIDIA",
-      "title": "Developer Technology Intern, AI - Summer 2027",
-      "location": "Santa Clara, CA",
-      "date": "2026-11-25",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=76b9112b-2d10-478d-a17d-33a627a53beb&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 64,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Sanofi",
       "title": "Manufacturing Science and Technology Intern",
       "location": "Swiftwater, PA",
@@ -319,6 +303,22 @@
       "category": "Qa Testing"
     },
     {
+      "company": "Ascension",
+      "title": "Technology Analyst Intern",
+      "location": "Remote in USA",
+      "date": "2026-12-09",
+      "url": "https://jobs.ascension.org/us/en/job/33927",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 58,
+      "reasons": [
+        "analyst match",
+        "Remote",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Analyst"
+    },
+    {
       "company": "Cardinal Health",
       "title": "Technology Intern",
       "location": "Dublin, OH",
@@ -351,22 +351,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Constellation Brands",
-      "title": "IT Intern - Marketing Technology Product Management",
-      "location": "Rochester, NY, Chicago, IL",
-      "date": "2026-11-09",
-      "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--IT---Marketing-Technology-Product-Management_R-41678",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "corporate it match",
-        "product match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Copart",
       "title": "Technology Product Analyst Intern",
       "location": "Dallas, TX",
@@ -385,12 +369,12 @@
     },
     {
       "company": "FieldPulse",
-      "title": "AI Product Manager Internship",
+      "title": "AI Product Manager Intern",
       "location": "Dallas, TX",
       "date": "2026-12-08",
-      "url": "https://applyguy.ai/jobs?company=FieldPulse&job=97b524bf-f016-46ea-b5a4-0bdf751e2414&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
       "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
+      "source": "SimplifyJobs Summer 2027 Internships",
       "score": 58,
       "reasons": [
         "product match",
@@ -433,6 +417,22 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Developer Technology Intern, AI - Summer 2027",
+      "location": "Santa Clara, CA",
+      "date": "2026-11-25",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=76b9112b-2d10-478d-a17d-33a627a53beb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 58,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Unum Group",
@@ -707,6 +707,21 @@
       "reasons": [
         "corporate it match",
         "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Constellation Brands",
+      "title": "IT Intern - Marketing Technology Product Management",
+      "location": "Rochester, NY, Chicago, IL",
+      "date": "2026-11-09",
+      "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--IT---Marketing-Technology-Product-Management_R-41678",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "corporate it match",
+        "product match"
       ],
       "category": "Corporate It"
     },
@@ -1011,21 +1026,6 @@
         "Summer 2027"
       ],
       "category": "Corporate It"
-    },
-    {
-      "company": "Cloudflare",
-      "title": "Business Systems Analyst Intern",
-      "location": "Austin, TX",
-      "date": "2026-04-13",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/7812290",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 50,
-      "reasons": [
-        "analyst match",
-        "Texas"
-      ],
-      "category": "Analyst"
     },
     {
       "company": "Cox",
@@ -1360,6 +1360,21 @@
     },
     {
       "company": "iCapital Network",
+      "title": "Post-Investments Technology Intern",
+      "location": "NYC",
+      "date": "2026-12-09",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "iCapital Network",
       "title": "Pre-Investments Technology Intern",
       "location": "NYC",
       "date": "2026-12-03",
@@ -1451,21 +1466,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Waters Corporation",
-      "title": "IT Intern - Software Development Platform Engineer",
-      "location": "Milford, MA",
-      "date": "2026-11-25",
-      "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=97c90c55-ab6d-48f8-bda6-bc5bc8e721e3&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Adobe",
       "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
       "location": "SF, San Jose, CA",
@@ -1486,8 +1486,8 @@
       "company": "Aireon",
       "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
       "location": "McLean, VA",
-      "date": "2026-12-07",
-      "url": "https://applyguy.ai/jobs?company=Aireon&job=8ff977b8-d8da-4d69-b68c-f71c640a3ef5&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "date": "2026-12-09",
+      "url": "https://applyguy.ai/jobs?company=Aireon&job=745fbc62-978b-46b3-bcaf-ff0b08f42c30&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1517,11 +1517,28 @@
       "category": "Product"
     },
     {
+      "company": "Constellation Brands",
+      "title": "Sales Enablement Product Management Intern",
+      "location": "Rochester, NY, Chicago, IL, San Antonio, TX",
+      "date": "2026-12-09",
+      "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Iridium Communications Inc.",
       "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
       "location": "McLean, VA",
-      "date": "2026-12-07",
-      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "date": "2026-12-09",
+      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=c6b0f124-65d5-4052-9e2b-b0b8e0ceb89d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1567,10 +1584,10 @@
     },
     {
       "company": "NVIDIA",
-      "title": "Product Management MBA Intern, GenAI Data Strategy - Summer 2027",
+      "title": "Product Management MBA Intern, Nemotron - Summer 2027",
       "location": "Santa Clara, CA",
-      "date": "2026-11-25",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=d627a43c-72b0-469e-8d73-6b3459668534&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "date": "2026-12-08",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1583,11 +1600,11 @@
       "category": "Product"
     },
     {
-      "company": "NVIDIA",
-      "title": "Product Management MBA Intern, Nemotron - Summer 2027",
-      "location": "Santa Clara, CA",
-      "date": "2026-12-08",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "company": "RTX",
+      "title": "Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)",
+      "location": "Tewksbury, MA",
+      "date": "2026-12-09",
+      "url": "https://applyguy.ai/jobs?company=RTX&job=f18f81bc-d1cd-4c63-9c00-eebf21b6b7ea&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1611,6 +1628,40 @@
       "reasons": [
         "product match",
         "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Businessolver",
+      "title": "Product Manager Intern - Accounting Majors",
+      "location": "Remote in USA",
+      "date": "2026-12-09",
+      "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "product match",
+        "Remote",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Businessolver",
+      "title": "Product Manager Internship, Accounting Majors  (Remote)",
+      "location": "Remote, U.S.",
+      "date": "2026-12-09",
+      "url": "https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "product match",
+        "Remote",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
@@ -1663,6 +1714,21 @@
         "generic data-role penalty"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Magna",
+      "title": "AI & Business Process Improvement Intern",
+      "location": "Highland Park, MI",
+      "date": "2026-12-09",
+      "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "analyst match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Analyst"
     },
     {
       "company": "National Information Solutions Cooperative (NISC)",
@@ -1802,76 +1868,12 @@
       "category": "Corporate It"
     },
     {
-      "company": "Gaig",
-      "title": "Technical Product Management Intern - Summer 2027",
-      "location": "Cincinnati, OH",
-      "date": "2026-11-17",
-      "url": "https://applyguy.ai/jobs?company=Gaig&job=1df4eac2-4bf0-4d9b-b419-7167738e21c3&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "recent: posted <=30 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Genuine Parts Company",
       "title": "Technology Intern",
       "location": "Atlanta, GA",
       "date": "2026-11-16",
       "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382",
       "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Great American Insurance Company",
-      "title": "Technical Product Management Intern - Summer 2027",
-      "location": "Cincinnati, OH",
-      "date": "2026-11-17",
-      "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "recent: posted <=30 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "J.M. Smucker",
-      "title": "Finance Technology Intern",
-      "location": "Orrville, OH",
-      "date": "2026-11-09",
-      "url": "https://smucker.wd5.myworkdayjobs.com/US_External_Careers/job/Orrville-OH/Finance-Technology-Intern--Summer-2027_116135",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Little Caesars Enterprises",
-      "title": "Portfolio IT Intern",
-      "location": "Detroit, MI",
-      "date": "2026-11-12",
-      "url": "https://ilitch.wd5.myworkdayjobs.com/lc/job/Detroit-MI/Intern--Portfolio-IT_R9716",
-      "description": "AI/ML/Data",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 40,
       "reasons": [
