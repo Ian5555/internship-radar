@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T04:10:05.939425+00:00",
+  "generated_at": "2026-12-11T06:36:39.694953+00:00",
   "count": 120,
   "matches": [
     {
@@ -335,22 +335,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Constellation Brands",
-      "title": "Digital Manufacturing Technology Intern",
-      "location": "Rochester, NY, San Antonio, TX",
-      "date": "2026-11-10",
-      "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Digital-Manufacturing-Technology_R-41681",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "corporate it match",
-        "Texas",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Copart",
       "title": "Technology Product Analyst Intern",
       "location": "Dallas, TX",
@@ -417,22 +401,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Developer Technology Intern, AI - Summer 2027",
-      "location": "Santa Clara, CA",
-      "date": "2026-11-25",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=76b9112b-2d10-478d-a17d-33a627a53beb&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
     },
     {
       "company": "Unum Group",
@@ -707,6 +675,21 @@
       "reasons": [
         "corporate it match",
         "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Constellation Brands",
+      "title": "Digital Manufacturing Technology Intern",
+      "location": "Rochester, NY, San Antonio, TX",
+      "date": "2026-11-10",
+      "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/San-Antonio-Texas/Intern--Digital-Manufacturing-Technology_R-41681",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "corporate it match",
+        "Texas"
       ],
       "category": "Corporate It"
     },
@@ -1026,6 +1009,21 @@
         "Summer 2027"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "AeroVironment",
+      "title": "Software Quality Assurance Engineering Intern",
+      "location": "Melbourne, FL",
+      "date": "2026-12-10",
+      "url": "https://applyguy.ai/jobs?company=AeroVironment&job=a2f57994-613d-43ee-b4cf-bcde25daa544&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 50,
+      "reasons": [
+        "qa testing match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Qa Testing"
     },
     {
       "company": "Cox",
@@ -1617,6 +1615,40 @@
       "category": "Product"
     },
     {
+      "company": "zebra",
+      "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
+      "location": "Holtsville, NY",
+      "date": "2026-12-10",
+      "url": "https://applyguy.ai/jobs?company=zebra&job=42aa00cf-9d47-4b09-b8a9-b0220880ac1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Zebra Technologies",
+      "title": "Product Management Intern - Advanced Data Capture",
+      "location": "Holtsville, NY",
+      "date": "2026-12-10",
+      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Zebra Technologies",
       "title": "Product Management Intern - Gen AI",
       "location": "Holtsville, NY",
@@ -1793,21 +1825,6 @@
       "category": "Product"
     },
     {
-      "company": "Allen Lund Company",
-      "title": "Customer Service Systems and Process Audit Intern",
-      "location": "Orlando, FL",
-      "date": "2026-11-10",
-      "url": "https://allenlundcompany.applytojob.com/apply/At334EGZh0/Customer-Service-Systems-Intern",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Arcesium",
       "title": "Technology Operations Intern",
       "location": "NYC",
@@ -1858,21 +1875,6 @@
       "location": "Columbus, OH",
       "date": "2026-11-20",
       "url": "https://recruiting.ultipro.com/AME1095ACHM/JobBoard/c06ddd6c-8fd2-42b0-96f5-4d70bdc7655a/OpportunityDetail?opportunityId=8b5cdf5c-af19-431d-b135-9f2c62c4d002",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Genuine Parts Company",
-      "title": "Technology Intern",
-      "location": "Atlanta, GA",
-      "date": "2026-11-16",
-      "url": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382",
       "description": "Software",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 40,
