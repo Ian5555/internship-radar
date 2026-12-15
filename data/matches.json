@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:24:35.836016+00:00",
+  "generated_at": "2026-12-15T10:49:40.339902+00:00",
   "count": 120,
   "matches": [
     {
@@ -1170,6 +1170,21 @@
       "category": "Product"
     },
     {
+      "company": "City of Greeley",
+      "title": "AI Development and Testing Intern 2-3",
+      "location": "Greeley, CO",
+      "date": "2026-12-14",
+      "url": "https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "qa testing match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
       "company": "Echodyne",
       "title": "Radar Verification & Flight Test Intern",
       "location": "Kirkland, WA",
@@ -1353,6 +1368,36 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
+    },
+    {
+      "company": "Foot Locker",
+      "title": "Technology Intern - iOS Mobile Engineering",
+      "location": "NYC",
+      "date": "2026-12-14",
+      "url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Foot Locker",
+      "title": "Technology Intern - Merchandising",
+      "location": "NYC",
+      "date": "2026-12-14",
+      "url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Goldman Sachs",
@@ -1593,6 +1638,23 @@
       "category": "Product"
     },
     {
+      "company": "Momentive",
+      "title": "Summer 2027 Product Management Intern",
+      "location": "Friendly, WV",
+      "date": "2026-12-14",
+      "url": "https://applyguy.ai/jobs?company=Momentive&job=c5bc2bca-ea7d-4c47-bad2-fceceb75aadf&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "NVIDIA",
       "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
       "location": "Santa Clara, CA",
@@ -1644,45 +1706,11 @@
       "category": "Product"
     },
     {
-      "company": "zebra",
-      "title": "2027 Summer Internship (US) - Product Management, Advanced Data Capture",
-      "location": "Holtsville, NY",
-      "date": "2026-12-10",
-      "url": "https://applyguy.ai/jobs?company=zebra&job=42aa00cf-9d47-4b09-b8a9-b0220880ac1b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Zebra Technologies",
       "title": "Product Management Intern - Advanced Data Capture",
       "location": "Holtsville, NY",
       "date": "2026-12-10",
       "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Zebra Technologies",
-      "title": "Product Management Intern - Gen AI",
-      "location": "Holtsville, NY",
-      "date": "2026-11-30",
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
       "description": "Product",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 44,
@@ -1807,42 +1835,12 @@
       "category": "Analyst"
     },
     {
-      "company": "National Information Solutions Cooperative (NISC)",
-      "title": "Intern - Technical Application Analyst (Financials Software, SQL)",
-      "location": "Mandan, ND",
-      "date": "2026-11-30",
-      "url": "https://applyguy.ai/jobs?company=National+Information+Solutions+Cooperative+%28NISC%29&job=de1645e1-55c1-4dfe-be2a-c5e6d484c8af&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
       "company": "Northrop Grumman",
       "title": "Computer Systems Analyst Intern",
       "location": "Linthicum Heights, MD",
       "date": "2026-12-03",
       "url": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887",
       "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
-      "company": "Signet Jewelers",
-      "title": "Business Analyst Intern",
-      "location": "Akron, OH",
-      "date": "2026-11-30",
-      "url": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Business-Analyst-Intern--Remote-_REQ_84702",
-      "description": "AI/ML/Data",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 42,
       "reasons": [
