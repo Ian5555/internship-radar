@@ -1,6 +1,6 @@
 # Latest Internship Radar
 
-Last refreshed: **2026-12-16 06:34 UTC**
+Last refreshed: **2026-12-16 21:45 UTC**
 
 Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive location boosts; corporate IT, QA/testing, systems/support, analyst, IT risk/audit, and consulting roles outrank generic product/data roles.
 
@@ -111,7 +111,7 @@ Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive locati
 | **44** | Iridium Communications Inc. | Product Management Internship &ndash; Summer 2027 | McLean, VA | Product | 2026-12-07 | NEW | [Apply](https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | Kla | Software Quality Engineering Intern | Milpitas, CA | Qa Testing | 2026-12-01 | Recent | [Apply](https://applyguy.ai/jobs?company=Kla&job=a4674d00-a21a-46e6-94a6-2f5aba3146e8&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | Momentive | Summer 2027 Product Management Intern | Friendly, WV | Product | 2026-12-14 | NEW | [Apply](https://applyguy.ai/jobs?company=Momentive&job=c5bc2bca-ea7d-4c47-bad2-fceceb75aadf&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
-| **44** | NVIDIA | Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 | Santa Clara, CA | Product | 2026-12-16 | NEW | [Apply](https://applyguy.ai/jobs?company=NVIDIA&job=6daf2ddc-b49a-4952-a139-92d9d6c9a8c6&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
+| **44** | NVIDIA | Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027 | Santa Clara, CA | Product | 2026-12-16 | NEW | [Apply](https://applyguy.ai/jobs?company=NVIDIA&job=649d4cfc-21cf-43c3-a804-8a349c8ca4d9&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | NVIDIA | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | Santa Clara, CA | Product | 2026-12-08 | NEW | [Apply](https://applyguy.ai/jobs?company=NVIDIA&job=29b512fb-1217-451f-85e5-bd697ff86a35&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | NVIDIA | Product Management MBA Intern, Nemotron - Summer 2027 | Santa Clara, CA | Product | 2026-12-08 | NEW | [Apply](https://applyguy.ai/jobs?company=NVIDIA&job=2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | RTX | Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027) | Tewksbury, MA | Product | 2026-12-09 | NEW | [Apply](https://applyguy.ai/jobs?company=RTX&job=f18f81bc-d1cd-4c63-9c00-eebf21b6b7ea&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
