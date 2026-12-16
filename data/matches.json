@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:49:40.339902+00:00",
+  "generated_at": "2026-12-16T06:34:00.595946+00:00",
   "count": 120,
   "matches": [
     {
@@ -240,22 +240,6 @@
       "category": "Analyst"
     },
     {
-      "company": "Sanofi",
-      "title": "Manufacturing Science and Technology Intern",
-      "location": "Swiftwater, PA",
-      "date": "2026-12-01",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 64,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "HCSC",
       "title": "Systems Analyst Intern",
       "location": "Chicago, IL, Richardson, TX",
@@ -337,8 +321,8 @@
       "company": "Copart",
       "title": "Technology Product Analyst Intern",
       "location": "Dallas, TX",
-      "date": "2026-12-07",
-      "url": "https://applyguy.ai/jobs?company=Copart&job=53da5b91-270e-44f9-a3af-fa3ddb79d49c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "date": "2026-12-16",
+      "url": "https://applyguy.ai/jobs?company=Copart&job=73edf8f5-a938-4fc8-b6b3-cdb6841d2e18&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 58,
@@ -400,6 +384,39 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
+    },
+    {
+      "company": "Samsung",
+      "title": "Product Management Intern",
+      "location": "Plano, TX",
+      "date": "2026-12-15",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 58,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Sanofi",
+      "title": "Manufacturing Science and Technology Intern",
+      "location": "Swiftwater, PA",
+      "date": "2026-12-01",
+      "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 58,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Unum Group",
@@ -1091,21 +1108,6 @@
       "category": "Product"
     },
     {
-      "company": "Kla",
-      "title": "Software Quality Engineering Intern",
-      "location": "Milpitas, CA",
-      "date": "2026-12-01",
-      "url": "https://applyguy.ai/jobs?company=Kla&job=a4674d00-a21a-46e6-94a6-2f5aba3146e8&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 50,
-      "reasons": [
-        "qa testing match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "LabCorp",
       "title": "Financial Analytics & Technology Intern - Financial Analytics Team",
       "location": "Remote in USA",
@@ -1228,21 +1230,6 @@
         "Summer 2027"
       ],
       "category": "Analyst"
-    },
-    {
-      "company": "Tokio Marine North America Services",
-      "title": "Information Technology Intern",
-      "location": "Bala Cynwyd, PA",
-      "date": "2026-12-01",
-      "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 48,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
     },
     {
       "company": "Tokyo Electron",
@@ -1476,21 +1463,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Micron Technology",
-      "title": "Mask Technology Intern",
-      "location": "Boise, ID",
-      "date": "2026-12-01",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Mask-Technology_JR119347",
-      "description": "Hardware",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Qorvo",
       "title": "Product Management Engineer Intern - High Performance Analog",
       "location": "Richardson, TX",
@@ -1553,23 +1525,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Adobe",
-      "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
-      "location": "SF, San Jose, CA",
-      "date": "2026-12-01",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Aireon",
       "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
       "location": "McLean, VA",
@@ -1587,11 +1542,11 @@
       "category": "Product"
     },
     {
-      "company": "Blueorigin",
-      "title": "Summer 2027 TeraWave Product Management Internship - MBA",
-      "location": "Kent, WA",
-      "date": "2026-12-01",
-      "url": "https://applyguy.ai/jobs?company=Blueorigin&job=962a6f06-8ad2-4de7-992e-2b0b7b5876fb&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "company": "Aireon",
+      "title": "Product Management Internship &ndash; Summer 2027",
+      "location": "McLean, VA",
+      "date": "2026-12-07",
+      "url": "https://applyguy.ai/jobs?company=Aireon&job=8ff977b8-d8da-4d69-b68c-f71c640a3ef5&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1638,11 +1593,60 @@
       "category": "Product"
     },
     {
+      "company": "Iridium Communications Inc.",
+      "title": "Product Management Internship &ndash; Summer 2027",
+      "location": "McLean, VA",
+      "date": "2026-12-07",
+      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Kla",
+      "title": "Software Quality Engineering Intern",
+      "location": "Milpitas, CA",
+      "date": "2026-12-01",
+      "url": "https://applyguy.ai/jobs?company=Kla&job=a4674d00-a21a-46e6-94a6-2f5aba3146e8&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "qa testing match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
       "company": "Momentive",
       "title": "Summer 2027 Product Management Intern",
       "location": "Friendly, WV",
       "date": "2026-12-14",
       "url": "https://applyguy.ai/jobs?company=Momentive&job=c5bc2bca-ea7d-4c47-bad2-fceceb75aadf&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "NVIDIA",
+      "title": "Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
+      "location": "Santa Clara, CA",
+      "date": "2026-12-16",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=6daf2ddc-b49a-4952-a139-92d9d6c9a8c6&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1706,6 +1710,23 @@
       "category": "Product"
     },
     {
+      "company": "Sec",
+      "title": "Product Management Intern",
+      "location": "6625 Excellence Way, TX",
+      "date": "2026-12-15",
+      "url": "https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Zebra Technologies",
       "title": "Product Management Intern - Advanced Data Capture",
       "location": "Holtsville, NY",
@@ -1717,6 +1738,23 @@
       "reasons": [
         "product match",
         "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Akamai Technologies",
+      "title": "Product Management Intern",
+      "location": "Remote in USA",
+      "date": "2026-12-15",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "product match",
+        "Remote",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
@@ -1848,38 +1886,6 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
-    },
-    {
-      "company": "Addepar",
-      "title": "Technical Product Management Intern (ADX) - Summer 2027",
-      "location": "New York City, NY",
-      "date": "2026-11-16",
-      "url": "https://applyguy.ai/jobs?company=Addepar&job=364ea8f8-a58b-4cce-8c07-8c0538c000d6&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "recent: posted <=30 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Calamos Investments",
-      "title": "Information Technology Research Development Intern",
-      "location": "Naperville, IL",
-      "date": "2026-11-20",
-      "url": "https://recruiting2.ultipro.com/cal1001cala/JobBoard/46b96419-fba6-4dd0-a5fa-715bdfcf845b/OpportunityDetail?opportunityId=8ba1e4ff-1ee1-46ab-b93f-9a4e4b6eb487",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
     }
   ],
   "errors": []
