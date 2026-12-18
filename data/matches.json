@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:26:53.358894+00:00",
+  "generated_at": "2026-12-18T18:08:40.826304+00:00",
   "count": 120,
   "matches": [
     {
@@ -209,6 +209,22 @@
       "category": "Corporate It"
     },
     {
+      "company": "Shell",
+      "title": "Digital Technology Intern",
+      "location": "Houston, TX",
+      "date": "2026-12-18",
+      "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Digital-Technology-Intern_R216813",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 66,
+      "reasons": [
+        "corporate it match",
+        "Texas",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "USAA",
       "title": "Technology Intern",
       "location": "Plano, TX, San Antonio, TX, Phoenix, AZ",
@@ -220,6 +236,22 @@
       "reasons": [
         "corporate it match",
         "DFW / North Texas"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Vanguard",
+      "title": "College to Corporate IT Internship - Technical Product Manager",
+      "location": "Malvern, PA",
+      "date": "2026-12-18",
+      "url": "https://applyguy.ai/jobs?company=Vanguard&job=509500ac-b3d0-419e-9d4c-a88b04cf8b85&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 66,
+      "reasons": [
+        "corporate it match",
+        "product match",
+        "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
     },
@@ -352,23 +384,6 @@
       "category": "Product"
     },
     {
-      "company": "Honeywell",
-      "title": "Product Management Intern",
-      "location": "Richardson, TX",
-      "date": "2026-12-03",
-      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Lennox International",
       "title": "Product Management Intern",
       "location": "Richardson, TX",
@@ -409,22 +424,6 @@
       "date": "2026-12-01",
       "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
       "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Unum Group",
-      "title": "IT Intern",
-      "location": "Chattanooga, TN, Columbia, SC, Portland, ME",
-      "date": "2026-11-17",
-      "url": "http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795",
-      "description": "Software",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 58,
       "reasons": [
@@ -845,6 +844,23 @@
       "category": "Corporate It"
     },
     {
+      "company": "Honeywell",
+      "title": "Product Management Intern",
+      "location": "Richardson, TX",
+      "date": "2026-12-03",
+      "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Humana",
       "title": "Technology Intern - Early ID Participants",
       "location": "Louisville, KY",
@@ -1008,6 +1024,21 @@
       "reasons": [
         "corporate it match",
         "Texas"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Unum Group",
+      "title": "IT Intern",
+      "location": "Chattanooga, TN, Columbia, SC, Portland, ME",
+      "date": "2026-11-17",
+      "url": "http://unum.wd1.myworkdayjobs.com/External/job/Chattanooga-Tennessee-USA/IT-Intern--Summer-2027-_836795",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027"
       ],
       "category": "Corporate It"
     },
@@ -1448,21 +1479,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "iCapital Network",
-      "title": "Pre-Investments Technology Intern",
-      "location": "NYC",
-      "date": "2026-12-03",
-      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Qorvo",
       "title": "Product Management Engineer Intern - High Performance Analog",
       "location": "Richardson, TX",
@@ -1493,21 +1509,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "Waters",
-      "title": "IT Intern - AI Center of Excellence",
-      "location": "Milford, MA",
-      "date": "2026-12-03",
-      "url": "https://uscareers-waters.icims.com/jobs/30398/job?mobile=true&needsRedirect=false",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
     },
     {
       "company": "Waters Corporation",
@@ -1623,23 +1624,6 @@
         "recent: posted <=30 days"
       ],
       "category": "Qa Testing"
-    },
-    {
-      "company": "Momentive",
-      "title": "Summer 2027 Product Management Intern",
-      "location": "Friendly, WV",
-      "date": "2026-12-14",
-      "url": "https://applyguy.ai/jobs?company=Momentive&job=c5bc2bca-ea7d-4c47-bad2-fceceb75aadf&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
     },
     {
       "company": "NVIDIA",
@@ -1888,6 +1872,21 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "Tokio Marine North America Services",
+      "title": "Information Technology Intern",
+      "location": "Bala Cynwyd, PA",
+      "date": "2026-12-01",
+      "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
     }
   ],
   "errors": []
