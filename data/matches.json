@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:08:40.826304+00:00",
+  "generated_at": "2026-12-19T17:38:28.513575+00:00",
   "count": 120,
   "matches": [
     {
@@ -49,24 +49,6 @@
         "Summer 2027"
       ],
       "category": "Corporate It"
-    },
-    {
-      "company": "Tanium",
-      "title": "Product Management Intern \u2013\u00a0Summer 2027",
-      "location": "Addison, TX",
-      "date": "2026-12-04",
-      "url": "https://applyguy.ai/jobs?company=Tanium&job=2b5fcc10-7803-4eb1-b331-84655529bd3b&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 76,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
     },
     {
       "company": "CVS Health",
@@ -131,6 +113,24 @@
         "Summer 2027"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Tanium",
+      "title": "Product Management Intern \u2013\u00a0Summer 2027",
+      "location": "Addison, TX",
+      "date": "2026-12-04",
+      "url": "https://applyguy.ai/jobs?company=Tanium&job=2b5fcc10-7803-4eb1-b331-84655529bd3b&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 70,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "Summer 2027",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "Blackhawk Network Holdings",
@@ -925,9 +925,9 @@
       "title": "Product Manager Intern",
       "location": "Dallas, TX",
       "date": "2026-11-19",
-      "url": "https://applyguy.ai/jobs?company=Megger&job=6eaa9613-bad5-40a6-9b58-0a2a019265f1&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "url": "https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870",
       "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
+      "source": "SimplifyJobs Summer 2027 Internships",
       "score": 52,
       "reasons": [
         "product match",
@@ -1248,6 +1248,21 @@
       "category": "Qa Testing"
     },
     {
+      "company": "Element Biosciences",
+      "title": "Software Automation Test Intern",
+      "location": "San Diego, CA",
+      "date": "2026-12-18",
+      "url": "https://applyguy.ai/jobs?company=Element+Biosciences&job=553c068a-f5c8-4b3f-9340-f80df7269ec7&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "qa testing match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
       "company": "First National Bank",
       "title": "Systems Analyst Intern - Consumer and Commercial Banking Technology",
       "location": "Pittsburgh, PA",
@@ -1479,6 +1494,21 @@
       "category": "Corporate It"
     },
     {
+      "company": "Lucid Motors",
+      "title": "Advanced Manufacturing Technology Intern - Tech Development",
+      "location": "Phoenix, AZ",
+      "date": "2026-12-18",
+      "url": "https://lucidmotors.com/careers/search/5290815007?gh_jid=5290815007",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "Qorvo",
       "title": "Product Management Engineer Intern - High Performance Analog",
       "location": "Richardson, TX",
@@ -1694,6 +1724,57 @@
       "category": "Product"
     },
     {
+      "company": "Rubrik Job Board",
+      "title": "Product Management Intern (Identity Resilience), Summer 2027",
+      "location": "Palo Alto, CA",
+      "date": "2026-12-18",
+      "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=2ce1c0a7-4f18-42f4-a367-5beaf5a8df47&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Rubrik Job Board",
+      "title": "Product Management Operations Intern (MBA), Summer 2027",
+      "location": "Palo Alto, CA",
+      "date": "2026-12-18",
+      "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=f963a731-5c81-41cd-9168-828121aecb21&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Rubrik Job Board",
+      "title": "Product Management Strategy Intern (MBA), Summer 2027",
+      "location": "Palo Alto, CA",
+      "date": "2026-12-18",
+      "url": "https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=d4a46d76-e8d4-4a25-bfd6-7e91f103f50e&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Sec",
       "title": "Product Management Intern",
       "location": "6625 Excellence Way, TX",
@@ -1809,84 +1890,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Innovation & Technology Internship - Data Engineering",
-      "location": "NYC",
-      "date": "2026-10-22",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Engineering---Summer-2027--Graduate-_R1081101",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "generic data-role penalty"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Innovation & Technology Internship - Data Science",
-      "location": "NYC",
-      "date": "2026-10-22",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "generic data-role penalty"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Devon Energy",
-      "title": "Technology Intern - Data Engineering",
-      "location": "Houston, TX, Oklahoma City, OK",
-      "date": "2026-08-20",
-      "url": "https://wd5.myworkdaysite.com/en-US/recruiting/devonenergy/Careers/job/Oklahoma-City-OK/Technology-Summer-Intern-2027_R26264-1",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "Texas",
-        "generic data-role penalty"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Magna",
-      "title": "AI & Business Process Improvement Intern",
-      "location": "Highland Park, MI",
-      "date": "2026-12-09",
-      "url": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Highland-Park-Michigan-US/AI---Business-Process-Improvement-Intern_R00273270",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
-      "company": "Tokio Marine North America Services",
-      "title": "Information Technology Intern",
-      "location": "Bala Cynwyd, PA",
-      "date": "2026-12-01",
-      "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
     }
   ],
   "errors": []
