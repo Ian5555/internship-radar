@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:38:28.513575+00:00",
+  "generated_at": "2026-12-20T17:47:11.423944+00:00",
   "count": 120,
   "matches": [
     {
@@ -318,22 +318,6 @@
       "category": "Analyst"
     },
     {
-      "company": "Lucid Motors",
-      "title": "Intern, Software QA Engineer, Infotainment, Summer 2027",
-      "location": "Newark, CA",
-      "date": "2026-11-19",
-      "url": "https://applyguy.ai/jobs?company=Lucid+Motors&job=dbbc9d6b-ff79-4b3a-9a31-e9fdb3c11234&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 60,
-      "reasons": [
-        "qa testing match",
-        "Summer 2027",
-        "recent: posted <=30 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "Ascension",
       "title": "Technology Analyst Intern",
       "location": "Remote in USA",
@@ -448,24 +432,6 @@
         "generic data-role penalty"
       ],
       "category": "Corporate It"
-    },
-    {
-      "company": "Highmark Health",
-      "title": "Product Management and Development Intern",
-      "location": "New Mexico, Washington, Kansas, Pennsylvania, North Dakota, Oregon, Delaware, Iowa, California, Washington, DC, Vermont, Wyoming, Connecticut, Texas, Montana, Florida, New Hampshire, Nevada, South Carolina, South Dakota, Georgia, Arizona, Mississippi, Tennessee, Virginia, Arkansas, Minnesota, Colorado, Nebraska, Rhode Island, Utah, Kentucky, West Virginia, NYC, Maryland, Hawaii, Wisconsin, Maine, Massachusetts, North Carolina, Oklahoma, Missouri, Ohio, New Jersey, Indiana, Louisiana, Alaska, Michigan, Illinois, Alabama, Idaho",
-      "date": "2026-11-19",
-      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 56,
-      "reasons": [
-        "product match",
-        "Texas",
-        "Summer 2027",
-        "recent: posted <=30 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
     },
     {
       "company": "Wells Fargo",
@@ -921,23 +887,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Megger",
-      "title": "Product Manager Intern",
-      "location": "Dallas, TX",
-      "date": "2026-11-19",
-      "url": "https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 52,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "recent: posted <=30 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Nationwide",
       "title": "Technology Intern",
       "location": "Des Moines, IA, Scottsdale, AZ, Columbus, OH",
@@ -1127,6 +1076,23 @@
       "location": "Austin, TX, Warren, MI",
       "date": "2026-09-18",
       "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 50,
+      "reasons": [
+        "product match",
+        "Texas",
+        "Summer 2027",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Highmark Health",
+      "title": "Product Management and Development Intern",
+      "location": "New Mexico, Washington, Kansas, Pennsylvania, North Dakota, Oregon, Delaware, Iowa, California, Washington, DC, Vermont, Wyoming, Connecticut, Texas, Montana, Florida, New Hampshire, Nevada, South Carolina, South Dakota, Georgia, Arizona, Mississippi, Tennessee, Virginia, Arkansas, Minnesota, Colorado, Nebraska, Rhode Island, Utah, Kentucky, West Virginia, NYC, Maryland, Hawaii, Wisconsin, Maine, Massachusetts, North Carolina, Oklahoma, Missouri, Ohio, New Jersey, Indiana, Louisiana, Alaska, Michigan, Illinois, Alabama, Idaho",
+      "date": "2026-11-19",
+      "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
       "description": "Product",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 50,
@@ -1507,6 +1473,22 @@
         "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Megger",
+      "title": "Product Manager Intern",
+      "location": "Dallas, TX",
+      "date": "2026-11-19",
+      "url": "https://megger.wd3.myworkdayjobs.com/MeggerCareers/job/Dallas-United-States/Product-Manager-Intern_JR100870",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "Qorvo",
@@ -1890,6 +1872,22 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
+    },
+    {
+      "company": "CVS Health",
+      "title": "Innovation & Technology Internship - Data Engineering",
+      "location": "NYC",
+      "date": "2026-10-22",
+      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Engineering---Summer-2027--Graduate-_R1081101",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "generic data-role penalty"
+      ],
+      "category": "Corporate It"
     }
   ],
   "errors": []
