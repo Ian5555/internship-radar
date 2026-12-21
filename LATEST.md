@@ -1,6 +1,6 @@
 # Latest Internship Radar
 
-Last refreshed: **2026-12-20 17:47 UTC**
+Last refreshed: **2026-12-21 21:40 UTC**
 
 Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive location boosts; corporate IT, QA/testing, systems/support, analyst, IT risk/audit, and consulting roles outrank generic product/data roles.
 
@@ -27,7 +27,7 @@ Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive locati
 | **62** | McKesson | Business Analyst Intern - Product Performance | Irving, TX | Analyst | 2026-09-16 | — | [Apply](https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/Irving-TX-USA---6555-North-State-Highway-161-P001/Business-Analyst-Intern--Product-Performance---Summer-2027_JR0153111) | SimplifyJobs Summer 2027 Internships |
 | **60** | Allianz | AIM Investment Systems Analyst Intern | Minneapolis, MN | Analyst | 2026-12-11 | NEW | [Apply](https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors) | SimplifyJobs Summer 2027 Internships |
 | **58** | Ascension | Technology Analyst Intern | Remote in USA | Analyst | 2026-12-09 | NEW | [Apply](https://jobs.ascension.org/us/en/job/33927) | SimplifyJobs Summer 2027 Internships |
-| **58** | Copart | Technology Product Analyst Intern | Dallas, TX | Product | 2026-12-16 | NEW | [Apply](https://applyguy.ai/jobs?company=Copart&job=73edf8f5-a938-4fc8-b6b3-cdb6841d2e18&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
+| **58** | Copart | Technology Product Analyst Intern | Dallas, TX | Product | 2026-12-07 | NEW | [Apply](https://applyguy.ai/jobs?company=Copart&job=53da5b91-270e-44f9-a3af-fa3ddb79d49c&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **58** | FieldPulse | AI Product Manager Intern | Dallas, TX | Product | 2026-12-08 | NEW | [Apply](https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3) | SimplifyJobs Summer 2027 Internships |
 | **58** | Lennox International | Product Management Intern | Richardson, TX | Product | 2026-12-12 | NEW | [Apply](https://applyguy.ai/jobs?company=Lennox+International&job=57c978ab-33d1-45fe-9a39-e807c4c04f41&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **58** | Samsung | Product Management Intern | Plano, TX | Product | 2026-12-15 | NEW | [Apply](https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859) | SimplifyJobs Summer 2027 Internships |
@@ -119,12 +119,12 @@ Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive locati
 | **44** | Rubrik Job Board | Product Management Operations Intern (MBA), Summer 2027 | Palo Alto, CA | Product | 2026-12-18 | NEW | [Apply](https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=f963a731-5c81-41cd-9168-828121aecb21&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | Rubrik Job Board | Product Management Strategy Intern (MBA), Summer 2027 | Palo Alto, CA | Product | 2026-12-18 | NEW | [Apply](https://applyguy.ai/jobs?company=Rubrik+Job+Board&job=d4a46d76-e8d4-4a25-bfd6-7e91f103f50e&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
 | **44** | Sec | Product Management Intern | 6625 Excellence Way, TX | Product | 2026-12-15 | NEW | [Apply](https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
+| **44** | T-Mobile | Product Manager Intern - AI Consumer Services | Bellevue, WA | Product | 2026-12-21 | NEW | [Apply](https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137) | SimplifyJobs Summer 2027 Internships |
 | **44** | Trimble | Software Product Manager Intern | Westminster, CO | Product | 2026-12-16 | NEW | [Apply](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286) | SimplifyJobs Summer 2027 Internships |
 | **44** | Zebra Technologies | Product Management Intern - Advanced Data Capture | Holtsville, NY | Product | 2026-12-10 | NEW | [Apply](https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648) | SimplifyJobs Summer 2027 Internships |
 | **42** | Akamai Technologies | Product Management Intern | Remote in USA | Product | 2026-12-15 | NEW | [Apply](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888) | SimplifyJobs Summer 2027 Internships |
 | **42** | Allianz | Business Analyst Intern | Richmond, VA | Analyst | 2026-12-11 | NEW | [Apply](https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors) | SimplifyJobs Summer 2027 Internships |
 | **42** | Businessolver | Product Manager Intern - Accounting Majors | Remote in USA | Product | 2026-12-09 | NEW | [Apply](https://www.businessolver.com/careers/openings/?gh_jid=8360510) | SimplifyJobs Summer 2027 Internships |
 | **42** | Businessolver | Product Manager Internship, Accounting Majors  (Remote) | Remote, U.S. | Product | 2026-12-09 | NEW | [Apply](https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships) | ApplyGuy 2027 Internships |
-| **42** | CVS Health | Innovation & Technology Internship - Data Engineering | NYC | Corporate It | 2026-10-22 | — | [Apply](https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Engineering---Summer-2027--Graduate-_R1081101) | SimplifyJobs Summer 2027 Internships |
 
 > Discovery feed only. Verify that the employer posting is still open and that you meet its requirements before applying.

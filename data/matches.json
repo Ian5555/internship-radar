@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:47:11.423944+00:00",
+  "generated_at": "2026-12-21T21:40:51.355517+00:00",
   "count": 120,
   "matches": [
     {
@@ -337,8 +337,8 @@
       "company": "Copart",
       "title": "Technology Product Analyst Intern",
       "location": "Dallas, TX",
-      "date": "2026-12-16",
-      "url": "https://applyguy.ai/jobs?company=Copart&job=73edf8f5-a938-4fc8-b6b3-cdb6841d2e18&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "date": "2026-12-07",
+      "url": "https://applyguy.ai/jobs?company=Copart&job=53da5b91-270e-44f9-a3af-fa3ddb79d49c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 58,
@@ -1774,6 +1774,23 @@
       "category": "Product"
     },
     {
+      "company": "T-Mobile",
+      "title": "Product Manager Intern - AI Consumer Services",
+      "location": "Bellevue, WA",
+      "date": "2026-12-21",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Trimble",
       "title": "Software Product Manager Intern",
       "location": "Westminster, CO",
@@ -1872,22 +1889,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Innovation & Technology Internship - Data Engineering",
-      "location": "NYC",
-      "date": "2026-10-22",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Engineering---Summer-2027--Graduate-_R1081101",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "generic data-role penalty"
-      ],
-      "category": "Corporate It"
     }
   ],
   "errors": []
