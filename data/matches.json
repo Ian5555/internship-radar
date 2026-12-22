@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T21:40:51.355517+00:00",
+  "generated_at": "2026-12-22T19:55:32.777757+00:00",
   "count": 120,
   "matches": [
     {
@@ -163,22 +163,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "Draper",
-      "title": "Systems Integration & Test Intern",
-      "location": "Cambridge, MA",
-      "date": "2026-12-07",
-      "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
-      "description": "Hardware",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 66,
-      "reasons": [
-        "qa testing match",
-        "Summer 2027",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "Ernst & Young",
       "title": "Data and Technology Intern - Multiple Teams",
       "location": "Miami, FL, Dallas, TX, Chicago, IL, NYC",
@@ -318,6 +302,22 @@
       "category": "Analyst"
     },
     {
+      "company": "Draper",
+      "title": "Systems Integration & Test Intern",
+      "location": "Cambridge, MA",
+      "date": "2026-12-07",
+      "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Systems-Integration---Test-Intern--Summer-2027-_JR003156",
+      "description": "Hardware",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 60,
+      "reasons": [
+        "qa testing match",
+        "Summer 2027",
+        "recent: posted <=30 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
       "company": "Ascension",
       "title": "Technology Analyst Intern",
       "location": "Remote in USA",
@@ -337,10 +337,10 @@
       "company": "Copart",
       "title": "Technology Product Analyst Intern",
       "location": "Dallas, TX",
-      "date": "2026-12-07",
-      "url": "https://applyguy.ai/jobs?company=Copart&job=53da5b91-270e-44f9-a3af-fa3ddb79d49c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "date": "2026-12-15",
+      "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316",
       "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
+      "source": "SimplifyJobs Summer 2027 Internships",
       "score": 58,
       "reasons": [
         "product match",
@@ -1352,6 +1352,21 @@
       "category": "Corporate It"
     },
     {
+      "company": "Centrica",
+      "title": "Technology Intern",
+      "location": "Reading, UK",
+      "date": "2026-12-22",
+      "url": "https://centrica.wd3.myworkdayjobs.com/Centrica/job/Reading/Technology-Summer-Intern_R0093714",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "Cisco",
       "title": "Customer Experience Product Management Specialist 1 Intern",
       "location": "San Jose, CA, Research Triangle, Durham, NC, Richardson, TX",
@@ -1507,6 +1522,21 @@
       "category": "Product"
     },
     {
+      "company": "Seagate Technology",
+      "title": "IT Intern",
+      "location": "Londonderry, UK",
+      "date": "2026-12-22",
+      "url": "https://seagatecareers.com/job/DerryLondonderry-IT-Intern/1457092000/?ats=successfactors",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "State Farm",
       "title": "Technology Product Analyst Intern - Innovation Group",
       "location": "Tempe, AZ, Dunwoody, GA, Richardson, TX, Bloomington, IL",
@@ -1555,23 +1585,6 @@
       "category": "Product"
     },
     {
-      "company": "Aireon",
-      "title": "Product Management Internship &ndash; Summer 2027",
-      "location": "McLean, VA",
-      "date": "2026-12-07",
-      "url": "https://applyguy.ai/jobs?company=Aireon&job=8ff977b8-d8da-4d69-b68c-f71c640a3ef5&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Constellation Brands",
       "title": "Sales Enablement Product Management Intern",
       "location": "Rochester, NY, Chicago, IL, San Antonio, TX",
@@ -1594,23 +1607,6 @@
       "location": "McLean, VA",
       "date": "2026-12-09",
       "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=c6b0f124-65d5-4052-9e2b-b0b8e0ceb89d&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Iridium Communications Inc.",
-      "title": "Product Management Internship &ndash; Summer 2027",
-      "location": "McLean, VA",
-      "date": "2026-12-07",
-      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=dabd87d4-97b6-4ba8-9260-1b3636286ab2&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1825,6 +1821,21 @@
       "category": "Product"
     },
     {
+      "company": "Acuity",
+      "title": "Data & Business Analyst Intern",
+      "location": "Atlanta, GA",
+      "date": "2026-12-21",
+      "url": "https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "analyst match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Analyst"
+    },
+    {
       "company": "Akamai Technologies",
       "title": "Product Management Intern",
       "location": "Remote in USA",
@@ -1864,23 +1875,6 @@
       "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
       "description": "Product",
       "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "product match",
-        "Remote",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Businessolver",
-      "title": "Product Manager Internship, Accounting Majors  (Remote)",
-      "location": "Remote, U.S.",
-      "date": "2026-12-09",
-      "url": "https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
       "score": 42,
       "reasons": [
         "product match",
