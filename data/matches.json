@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:55:32.777757+00:00",
+  "generated_at": "2026-12-23T19:36:14.010805+00:00",
   "count": 120,
   "matches": [
     {
@@ -339,23 +339,6 @@
       "location": "Dallas, TX",
       "date": "2026-12-15",
       "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "FieldPulse",
-      "title": "AI Product Manager Intern",
-      "location": "Dallas, TX",
-      "date": "2026-12-08",
-      "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
       "description": "Product",
       "source": "SimplifyJobs Summer 2027 Internships",
       "score": 58,
@@ -748,6 +731,23 @@
         "Texas"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "FieldPulse",
+      "title": "AI Product Manager Intern",
+      "location": "Dallas, TX",
+      "date": "2026-12-08",
+      "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "FNBO",
@@ -1199,21 +1199,6 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Echodyne",
-      "title": "Radar Verification & Flight Test Intern",
-      "location": "Kirkland, WA",
-      "date": "2026-12-08",
-      "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
-      "description": "Hardware",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 48,
-      "reasons": [
-        "qa testing match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "Element Biosciences",
       "title": "Software Automation Test Intern",
       "location": "San Diego, CA",
@@ -1602,6 +1587,23 @@
       "category": "Product"
     },
     {
+      "company": "Gaig",
+      "title": "Product Management Intern (Summer 2027)",
+      "location": "Cincinnati, OH",
+      "date": "2026-12-22",
+      "url": "https://applyguy.ai/jobs?company=Gaig&job=f764b708-b355-41e7-8977-17a34ba5ab83&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Iridium Communications Inc.",
       "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
       "location": "McLean, VA",
@@ -1639,40 +1641,6 @@
       "location": "Santa Clara, CA",
       "date": "2026-12-16",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=649d4cfc-21cf-43c3-a804-8a349c8ca4d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
-      "location": "Santa Clara, CA",
-      "date": "2026-12-08",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=29b512fb-1217-451f-85e5-bd697ff86a35&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Product Management MBA Intern, Nemotron - Summer 2027",
-      "location": "Santa Clara, CA",
-      "date": "2026-12-08",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=2e1a1f2c-779a-4ff7-a9a7-3272f8e1674c&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1883,6 +1851,39 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
+    },
+    {
+      "company": "Businessolver",
+      "title": "Product Manager Internship, Accounting Majors  (Remote)",
+      "location": "Remote, U.S.",
+      "date": "2026-12-09",
+      "url": "https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "product match",
+        "Remote",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "CVS Health",
+      "title": "Innovation & Technology Internship - Data Engineering",
+      "location": "NYC",
+      "date": "2026-10-22",
+      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Engineering---Summer-2027--Graduate-_R1081101",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "generic data-role penalty"
+      ],
+      "category": "Corporate It"
     }
   ],
   "errors": []
