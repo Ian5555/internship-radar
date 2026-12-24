@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:36:14.010805+00:00",
+  "generated_at": "2026-12-24T19:31:29.494992+00:00",
   "count": 120,
   "matches": [
     {
@@ -318,22 +318,6 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Ascension",
-      "title": "Technology Analyst Intern",
-      "location": "Remote in USA",
-      "date": "2026-12-09",
-      "url": "https://jobs.ascension.org/us/en/job/33927",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "analyst match",
-        "Remote",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
       "company": "Copart",
       "title": "Technology Product Analyst Intern",
       "location": "Dallas, TX",
@@ -596,6 +580,22 @@
         "product match"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Ascension",
+      "title": "Technology Analyst Intern",
+      "location": "Remote in USA",
+      "date": "2026-12-09",
+      "url": "https://jobs.ascension.org/us/en/job/33927",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "analyst match",
+        "Remote",
+        "recent: posted <=30 days"
+      ],
+      "category": "Analyst"
     },
     {
       "company": "BP",
@@ -1445,21 +1445,6 @@
       "category": "Analyst"
     },
     {
-      "company": "iCapital Network",
-      "title": "Post-Investments Technology Intern",
-      "location": "NYC",
-      "date": "2026-12-09",
-      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Lucid Motors",
       "title": "Advanced Manufacturing Technology Intern - Tech Development",
       "location": "Phoenix, AZ",
@@ -1553,34 +1538,17 @@
       "category": "Corporate It"
     },
     {
-      "company": "Aireon",
-      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
-      "location": "McLean, VA",
-      "date": "2026-12-09",
-      "url": "https://applyguy.ai/jobs?company=Aireon&job=745fbc62-978b-46b3-bcaf-ff0b08f42c30&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "company": "Adobe",
+      "title": "2027 Intern - GTM AI Product Management Intern",
+      "location": "San Jose, CA",
+      "date": "2026-12-24",
+      "url": "https://applyguy.ai/jobs?company=Adobe&job=7346530a-ef66-4a2b-8fbf-2fcf71dea055&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
       "reasons": [
         "product match",
         "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Constellation Brands",
-      "title": "Sales Enablement Product Management Intern",
-      "location": "Rochester, NY, Chicago, IL, San Antonio, TX",
-      "date": "2026-12-09",
-      "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Texas",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
@@ -1592,23 +1560,6 @@
       "location": "Cincinnati, OH",
       "date": "2026-12-22",
       "url": "https://applyguy.ai/jobs?company=Gaig&job=f764b708-b355-41e7-8977-17a34ba5ab83&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Iridium Communications Inc.",
-      "title": "Product Management (Sales & Marketing) Internship &ndash; Summer 2027",
-      "location": "McLean, VA",
-      "date": "2026-12-09",
-      "url": "https://applyguy.ai/jobs?company=Iridium+Communications+Inc.&job=c6b0f124-65d5-4052-9e2b-b0b8e0ceb89d&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1641,23 +1592,6 @@
       "location": "Santa Clara, CA",
       "date": "2026-12-16",
       "url": "https://applyguy.ai/jobs?company=NVIDIA&job=649d4cfc-21cf-43c3-a804-8a349c8ca4d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "RTX",
-      "title": "Advanced Integrated Surface Sensors - Product Management Intern (Summer 2027)",
-      "location": "Tewksbury, MA",
-      "date": "2026-12-09",
-      "url": "https://applyguy.ai/jobs?company=RTX&job=f18f81bc-d1cd-4c63-9c00-eebf21b6b7ea&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1836,40 +1770,6 @@
       "category": "Analyst"
     },
     {
-      "company": "Businessolver",
-      "title": "Product Manager Intern - Accounting Majors",
-      "location": "Remote in USA",
-      "date": "2026-12-09",
-      "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "product match",
-        "Remote",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Businessolver",
-      "title": "Product Manager Internship, Accounting Majors  (Remote)",
-      "location": "Remote, U.S.",
-      "date": "2026-12-09",
-      "url": "https://applyguy.ai/jobs?company=Businessolver&job=eb0ae76c-dc59-4613-a076-26bf9f2e8bca&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "product match",
-        "Remote",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "CVS Health",
       "title": "Innovation & Technology Internship - Data Engineering",
       "location": "NYC",
@@ -1882,6 +1782,98 @@
         "corporate it match",
         "Summer 2027",
         "generic data-role penalty"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "CVS Health",
+      "title": "Innovation & Technology Internship - Data Science",
+      "location": "NYC",
+      "date": "2026-10-22",
+      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "generic data-role penalty"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Devon Energy",
+      "title": "Technology Intern - Data Engineering",
+      "location": "Houston, TX, Oklahoma City, OK",
+      "date": "2026-08-20",
+      "url": "https://wd5.myworkdaysite.com/en-US/recruiting/devonenergy/Careers/job/Oklahoma-City-OK/Technology-Summer-Intern-2027_R26264-1",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "corporate it match",
+        "Texas",
+        "generic data-role penalty"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Echodyne",
+      "title": "Radar Verification & Flight Test Intern",
+      "location": "Kirkland, WA",
+      "date": "2026-12-08",
+      "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
+      "description": "Hardware",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "qa testing match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
+      "company": "Neurocrine Biosciences",
+      "title": "R&D IT Analyst & Applied AI Intern",
+      "location": "San Diego, CA",
+      "date": "2026-12-23",
+      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "analyst match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Analyst"
+    },
+    {
+      "company": "Tokio Marine North America Services",
+      "title": "Information Technology Intern",
+      "location": "Bala Cynwyd, PA",
+      "date": "2026-12-01",
+      "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "iCapital Network",
+      "title": "Post-Investments Technology Intern",
+      "location": "NYC",
+      "date": "2026-12-09",
+      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 40,
+      "reasons": [
+        "corporate it match",
+        "recent: posted <=30 days"
       ],
       "category": "Corporate It"
     }
