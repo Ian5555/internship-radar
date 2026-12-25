@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:31:29.494992+00:00",
+  "generated_at": "2026-12-25T19:19:40.793251+00:00",
   "count": 120,
   "matches": [
     {
@@ -254,6 +254,22 @@
         "Summer 2027"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "Public Service Enterprise Group",
+      "title": "IT Intern - EAPS Integration",
+      "location": "Newark, NJ",
+      "date": "2026-12-24",
+      "url": "https://jobs.pseg.com/job/Newark-Summer-2027-IT-Intern-EAPS-Integration-NJ-07101/1461230300/?ats=successfactors",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 64,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "HCSC",
@@ -1022,21 +1038,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "AeroVironment",
-      "title": "Software Quality Assurance Engineering Intern",
-      "location": "Melbourne, FL",
-      "date": "2026-12-10",
-      "url": "https://applyguy.ai/jobs?company=AeroVironment&job=a2f57994-613d-43ee-b4cf-bcde25daa544&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 50,
-      "reasons": [
-        "qa testing match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "Cox",
       "title": "Product Management Intern",
       "location": "Austin, TX",
@@ -1244,6 +1245,21 @@
       "category": "Analyst"
     },
     {
+      "company": "Southern First Bank",
+      "title": "Information Technology Intern",
+      "location": "Greenville, SC",
+      "date": "2026-12-25",
+      "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=d53b46dd-07e8-46c7-99ae-20e7d180d783",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "Tokyo Electron",
       "title": "Sales Business Analyst Intern",
       "location": "Austin, TX",
@@ -1257,6 +1273,21 @@
         "Texas"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "TowneBank",
+      "title": "Enterprise Stress Testing Intern",
+      "location": "Suffolk, VA",
+      "date": "2026-12-25",
+      "url": "https://recruiting.ultipro.com/tow1004/JobBoard/f7640ed7-29f8-4907-9406-d531c2965ffa/OpportunityDetail?opportunityId=b3bdcc04-6a95-471d-ad17-4075c8cbe423",
+      "description": "Quant",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "qa testing match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Qa Testing"
     },
     {
       "company": "Vanguard",
@@ -1555,6 +1586,21 @@
       "category": "Product"
     },
     {
+      "company": "AeroVironment",
+      "title": "Software Quality Assurance Engineering Intern",
+      "location": "Melbourne, FL",
+      "date": "2026-12-10",
+      "url": "https://applyguy.ai/jobs?company=AeroVironment&job=a2f57994-613d-43ee-b4cf-bcde25daa544&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Software Engineering",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "qa testing match",
+        "recent: posted <=30 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
       "company": "Gaig",
       "title": "Product Management Intern (Summer 2027)",
       "location": "Cincinnati, OH",
@@ -1566,6 +1612,23 @@
       "reasons": [
         "product match",
         "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "IBM",
+      "title": "Product Manager Intern",
+      "location": "Austin, TX, San Jose, CA, Durham, NC, Lowell, MA",
+      "date": "2026-12-25",
+      "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Texas",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
@@ -1706,23 +1769,6 @@
       "category": "Product"
     },
     {
-      "company": "Zebra Technologies",
-      "title": "Product Management Intern - Advanced Data Capture",
-      "location": "Holtsville, NY",
-      "date": "2026-12-10",
-      "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Acuity",
       "title": "Data & Business Analyst Intern",
       "location": "Atlanta, GA",
@@ -1831,51 +1877,6 @@
         "recent: posted <=30 days"
       ],
       "category": "Qa Testing"
-    },
-    {
-      "company": "Neurocrine Biosciences",
-      "title": "R&D IT Analyst & Applied AI Intern",
-      "location": "San Diego, CA",
-      "date": "2026-12-23",
-      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/R-D-IT-Analyst---Applied-AI-Intern_R7599",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
-      "company": "Tokio Marine North America Services",
-      "title": "Information Technology Intern",
-      "location": "Bala Cynwyd, PA",
-      "date": "2026-12-01",
-      "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/Information-Technology-Internship--Summer--Full-Time---Hybrid--Bala-Cynwyd--PA_10001209",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "iCapital Network",
-      "title": "Post-Investments Technology Intern",
-      "location": "NYC",
-      "date": "2026-12-09",
-      "url": "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958702002",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 40,
-      "reasons": [
-        "corporate it match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
     }
   ],
   "errors": []
