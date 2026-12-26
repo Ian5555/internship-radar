@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:19:40.793251+00:00",
+  "generated_at": "2026-12-26T18:05:53.561363+00:00",
   "count": 120,
   "matches": [
     {
@@ -47,6 +47,38 @@
         "corporate it match",
         "DFW / North Texas",
         "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Toyota",
+      "title": "TFS Data & Technology Intern",
+      "location": "Plano, TX",
+      "date": "2026-09-04",
+      "url": "https://toyota.wd503.myworkdayjobs.com/TMNA_College/job/Plano-Texas/Toyota-Financial-Services-2027-Internship-Opportunities---Internal-Referral_10334324",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 84,
+      "reasons": [
+        "corporate it match",
+        "DFW / North Texas",
+        "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "Lockheed Martin",
+      "title": "Information Technology Health Digital Solutions / AI Intern - Enterprise Business Services",
+      "location": "Fort Worth, TX",
+      "date": "2026-12-25",
+      "url": "https://lockheedmartin.eightfold.ai/careers/job/996477363194",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 78,
+      "reasons": [
+        "corporate it match",
+        "DFW / North Texas",
+        "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
     },
@@ -302,22 +334,6 @@
       "category": "Analyst"
     },
     {
-      "company": "Allianz",
-      "title": "AIM Investment Systems Analyst Intern",
-      "location": "Minneapolis, MN",
-      "date": "2026-12-11",
-      "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 60,
-      "reasons": [
-        "analyst match",
-        "Summer 2027",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
       "company": "Draper",
       "title": "Systems Integration & Test Intern",
       "location": "Cambridge, MA",
@@ -431,6 +447,22 @@
         "generic data-role penalty"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Allianz",
+      "title": "AIM Investment Systems Analyst Intern",
+      "location": "Minneapolis, MN",
+      "date": "2026-12-11",
+      "url": "https://internal-careers.allianz.com/job/Minneapolis-Summer-2027-AIM-Investment-Systems-Analyst-Internship-Fully-Onsite-MN-55416/1451914333/?ats=successfactors",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 54,
+      "reasons": [
+        "analyst match",
+        "Summer 2027",
+        "recent: posted <=30 days"
+      ],
+      "category": "Analyst"
     },
     {
       "company": "Chevron",
@@ -1215,6 +1247,21 @@
       "category": "Qa Testing"
     },
     {
+      "company": "Farm Bureau Financial Services",
+      "title": "Information Technology Intern",
+      "location": "West Des Moines, IA",
+      "date": "2026-12-26",
+      "url": "https://fbfs.csod.com/ux/ats/careersite/1/requisition/6816/application?c=fbfs",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "First National Bank",
       "title": "Systems Analyst Intern - Consumer and Commercial Banking Technology",
       "location": "Pittsburgh, PA",
@@ -1337,6 +1384,21 @@
       "category": "Product"
     },
     {
+      "company": "Berkshire Hathaway Specialty Insurance",
+      "title": "Technology Intern",
+      "location": "Stevens Point, WI",
+      "date": "2026-12-26",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=eebd886f-daae-4f3a-8a1b-d9c9a65d9d49&jobId=9207151167384_1&requisitionId=9207151167384_1",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "Blackhawk Network Holdings",
       "title": "Product Management Intern",
       "location": "Coppell, TX",
@@ -1351,21 +1413,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "CarMax",
-      "title": "Technology Intern",
-      "location": "Atlanta, GA",
-      "date": "2026-12-11",
-      "url": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Atlanta/CarMax-Auto-Finance--Technology-Intern_JR-191466",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
     },
     {
       "company": "Centrica",
@@ -1474,6 +1521,21 @@
         "Remote"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "Kimball International",
+      "title": "Information Technology Integration Engineer Intern",
+      "location": "Jasper, IN",
+      "date": "2026-12-26",
+      "url": "https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001239907006",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Lucid Motors",
@@ -1601,6 +1663,23 @@
       "category": "Qa Testing"
     },
     {
+      "company": "Boardwalk Pipelines",
+      "title": "Innovation & Product Management Intern",
+      "location": "Houston, TX",
+      "date": "2026-12-14",
+      "url": "https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Gaig",
       "title": "Product Management Intern (Summer 2027)",
       "location": "Cincinnati, OH",
@@ -1648,6 +1727,23 @@
         "recent: posted <=30 days"
       ],
       "category": "Qa Testing"
+    },
+    {
+      "company": "Klein Tools",
+      "title": "Product Management Intern",
+      "location": "Mansfield, TX",
+      "date": "2026-12-14",
+      "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13466",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "NVIDIA",
@@ -1782,101 +1878,6 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
-    },
-    {
-      "company": "Akamai Technologies",
-      "title": "Product Management Intern",
-      "location": "Remote in USA",
-      "date": "2026-12-15",
-      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "product match",
-        "Remote",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Allianz",
-      "title": "Business Analyst Intern",
-      "location": "Richmond, VA",
-      "date": "2026-12-11",
-      "url": "https://internal-careers.allianz.com/job/Richmond-Business-Analyst-Intern-VA-23233/1460417033/?ats=successfactors",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Innovation & Technology Internship - Data Engineering",
-      "location": "NYC",
-      "date": "2026-10-22",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Engineering---Summer-2027--Graduate-_R1081101",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "generic data-role penalty"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "CVS Health",
-      "title": "Innovation & Technology Internship - Data Science",
-      "location": "NYC",
-      "date": "2026-10-22",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship---Data-Science---Summer-2027--Graduate-_R1081038",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "generic data-role penalty"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Devon Energy",
-      "title": "Technology Intern - Data Engineering",
-      "location": "Houston, TX, Oklahoma City, OK",
-      "date": "2026-08-20",
-      "url": "https://wd5.myworkdaysite.com/en-US/recruiting/devonenergy/Careers/job/Oklahoma-City-OK/Technology-Summer-Intern-2027_R26264-1",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "corporate it match",
-        "Texas",
-        "generic data-role penalty"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Echodyne",
-      "title": "Radar Verification & Flight Test Intern",
-      "location": "Kirkland, WA",
-      "date": "2026-12-08",
-      "url": "https://job-boards.greenhouse.io/echodyneinternships/jobs/4734265006",
-      "description": "Hardware",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "qa testing match",
-        "recent: posted <=30 days"
-      ],
-      "category": "Qa Testing"
     }
   ],
   "errors": []
