@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:05:53.561363+00:00",
+  "generated_at": "2026-12-27T18:29:01.377620+00:00",
   "count": 120,
   "matches": [
     {
@@ -334,6 +334,22 @@
       "category": "Analyst"
     },
     {
+      "company": "Publishers Circulation Fulfillment",
+      "title": "IT Intern - Software Development",
+      "location": "Remote in USA",
+      "date": "2026-12-18",
+      "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e8325f5d37d043c6762058039b63b706/jobs/196470",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 62,
+      "reasons": [
+        "corporate it match",
+        "Remote",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "Draper",
       "title": "Systems Integration & Test Intern",
       "location": "Cambridge, MA",
@@ -357,23 +373,6 @@
       "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316",
       "description": "Product",
       "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Lennox International",
-      "title": "Product Management Intern",
-      "location": "Richardson, TX",
-      "date": "2026-12-12",
-      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=57c978ab-33d1-45fe-9a39-e807c4c04f41&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
       "score": 58,
       "reasons": [
         "product match",
@@ -935,6 +934,23 @@
       "category": "Corporate It"
     },
     {
+      "company": "Lennox International",
+      "title": "Product Management Intern",
+      "location": "Richardson, TX",
+      "date": "2026-12-12",
+      "url": "https://applyguy.ai/jobs?company=Lennox+International&job=57c978ab-33d1-45fe-9a39-e807c4c04f41&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "Nationwide",
       "title": "Technology Intern",
       "location": "Des Moines, IA, Scottsdale, AZ, Columbus, OH",
@@ -1185,6 +1201,21 @@
       "category": "Analyst"
     },
     {
+      "company": "American Industrial Transport",
+      "title": "Software Development & Quality Assurance Intern",
+      "location": "St Charles, MO",
+      "date": "2026-12-27",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6509ee70-a027-4564-8c52-a940ca8d35b3&jobId=9200897864420_160&requisitionId=9200897864420_160",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "qa testing match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Qa Testing"
+    },
+    {
       "company": "Assurant",
       "title": "Product Analyst Intern - Housing",
       "location": "Remote in USA",
@@ -1215,6 +1246,21 @@
         "NEW: posted <=14 days"
       ],
       "category": "Qa Testing"
+    },
+    {
+      "company": "City of Mountain View",
+      "title": "Information Technology Intern - GIS",
+      "location": "Mountain View, CA",
+      "date": "2026-12-21",
+      "url": "https://www.governmentjobs.com/careers/mountainview/jobs/5576983-0",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 48,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
     },
     {
       "company": "Draper",
@@ -1523,6 +1569,21 @@
       "category": "Analyst"
     },
     {
+      "company": "Kentucky Personnel Cabinet",
+      "title": "Team Kentucky Internship Program - Public Protection, Office of Information Technology",
+      "location": "Frankfort, KY",
+      "date": "2026-12-26",
+      "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/50/requisition/82827/application?c=kypersonnelcabinet",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 46,
+      "reasons": [
+        "corporate it match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "Kimball International",
       "title": "Information Technology Integration Engineer Intern",
       "location": "Jasper, IN",
@@ -1616,13 +1677,13 @@
       "category": "Product"
     },
     {
-      "company": "Waters Corporation",
-      "title": "IT Intern - Software Development Platform Engineer",
-      "location": "Milford, MA",
-      "date": "2026-12-12",
-      "url": "https://applyguy.ai/jobs?company=Waters+Corporation&job=86719b94-8d85-41d0-bc82-d7a84893ad15&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Software Engineering",
-      "source": "ApplyGuy 2027 Internships",
+      "company": "Village of Hoffman Estates",
+      "title": "Spatial Technology Intern",
+      "location": "Hoffman Estates, IL",
+      "date": "2026-12-22",
+      "url": "https://www.governmentjobs.com/careers/hoffmanestates/jobs/5589424-0",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
       "score": 46,
       "reasons": [
         "corporate it match",
@@ -1812,72 +1873,6 @@
         "product secondary-lane penalty"
       ],
       "category": "Product"
-    },
-    {
-      "company": "Sec",
-      "title": "Product Management Intern",
-      "location": "6625 Excellence Way, TX",
-      "date": "2026-12-15",
-      "url": "https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "T-Mobile",
-      "title": "Product Manager Intern - AI Consumer Services",
-      "location": "Bellevue, WA",
-      "date": "2026-12-21",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Trimble",
-      "title": "Software Product Manager Intern",
-      "location": "Westminster, CO",
-      "date": "2026-12-16",
-      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Acuity",
-      "title": "Data & Business Analyst Intern",
-      "location": "Atlanta, GA",
-      "date": "2026-12-21",
-      "url": "https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
     }
   ],
   "errors": []
