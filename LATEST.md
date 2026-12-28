@@ -1,6 +1,6 @@
 # Latest Internship Radar
 
-Last refreshed: **2026-12-27 18:29 UTC**
+Last refreshed: **2026-12-28 23:22 UTC**
 
 Strict Summer 2027 feed. DFW/North Texas, Texas, and remote roles receive location boosts; corporate IT, QA/testing, systems/support, analyst, IT risk/audit, and consulting roles outrank generic product/data roles.
 
