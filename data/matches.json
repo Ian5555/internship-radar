@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:22:57.352703+00:00",
+  "generated_at": "2026-12-29T20:47:32.663152+00:00",
   "count": 120,
   "matches": [
     {
@@ -252,22 +252,6 @@
       "reasons": [
         "corporate it match",
         "DFW / North Texas"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Vanguard",
-      "title": "College to Corporate IT Internship - Technical Product Manager",
-      "location": "Malvern, PA",
-      "date": "2026-12-18",
-      "url": "https://applyguy.ai/jobs?company=Vanguard&job=509500ac-b3d0-419e-9d4c-a88b04cf8b85&utm_source=github&utm_medium=listing&utm_campaign=internships",
-      "description": "Product",
-      "source": "ApplyGuy 2027 Internships",
-      "score": 66,
-      "reasons": [
-        "corporate it match",
-        "product match",
-        "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
     },
@@ -1233,21 +1217,6 @@
       "category": "Product"
     },
     {
-      "company": "City of Greeley",
-      "title": "AI Development and Testing Intern 2-3",
-      "location": "Greeley, CO",
-      "date": "2026-12-14",
-      "url": "https://elvp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2857",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 48,
-      "reasons": [
-        "qa testing match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
-    },
-    {
       "company": "City of Mountain View",
       "title": "Information Technology Intern - GIS",
       "location": "Mountain View, CA",
@@ -1508,36 +1477,6 @@
       "category": "Product"
     },
     {
-      "company": "Foot Locker",
-      "title": "Technology Intern - iOS Mobile Engineering",
-      "location": "NYC",
-      "date": "2026-12-14",
-      "url": "https://careers.footlocker.com/jobs/75798?icims=1&lang=en-us",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
-      "company": "Foot Locker",
-      "title": "Technology Intern - Merchandising",
-      "location": "NYC",
-      "date": "2026-12-14",
-      "url": "https://careers.footlocker.com/jobs/75800?icims=1&lang=en-us",
-      "description": "Software",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 46,
-      "reasons": [
-        "corporate it match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "Goldman Sachs",
       "title": "AWM Product Management Analyst Intern",
       "location": "Dallas, TX",
@@ -1724,23 +1663,6 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Boardwalk Pipelines",
-      "title": "Innovation & Product Management Intern",
-      "location": "Houston, TX",
-      "date": "2026-12-14",
-      "url": "https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 44,
-      "reasons": [
-        "product match",
-        "Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Gaig",
       "title": "Product Management Intern (Summer 2027)",
       "location": "Cincinnati, OH",
@@ -1790,17 +1712,17 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Klein Tools",
-      "title": "Product Management Intern",
-      "location": "Mansfield, TX",
-      "date": "2026-12-14",
-      "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13466",
+      "company": "NVIDIA",
+      "title": "Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
+      "location": "Santa Clara, CA",
+      "date": "2026-12-16",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=649d4cfc-21cf-43c3-a804-8a349c8ca4d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
+      "source": "ApplyGuy 2027 Internships",
       "score": 44,
       "reasons": [
         "product match",
-        "Texas",
+        "Summer 2027",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
@@ -1808,10 +1730,10 @@
     },
     {
       "company": "NVIDIA",
-      "title": "Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
+      "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
       "location": "Santa Clara, CA",
-      "date": "2026-12-16",
-      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=649d4cfc-21cf-43c3-a804-8a349c8ca4d9&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "date": "2026-12-29",
+      "url": "https://applyguy.ai/jobs?company=NVIDIA&job=6bec6fd9-add5-418b-a351-a22cc165ea79&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
@@ -1869,6 +1791,89 @@
       "reasons": [
         "product match",
         "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Sec",
+      "title": "Product Management Intern",
+      "location": "6625 Excellence Way, TX",
+      "date": "2026-12-15",
+      "url": "https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Texas",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "T-Mobile",
+      "title": "Product Manager Intern - AI Consumer Services",
+      "location": "Bellevue, WA",
+      "date": "2026-12-21",
+      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Trimble",
+      "title": "Software Product Manager Intern",
+      "location": "Westminster, CO",
+      "date": "2026-12-16",
+      "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Software-Product-Manager--Summer-2027-_R58286",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Acuity",
+      "title": "Data & Business Analyst Intern",
+      "location": "Atlanta, GA",
+      "date": "2026-12-21",
+      "url": "https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "analyst match",
+        "NEW: posted <=14 days"
+      ],
+      "category": "Analyst"
+    },
+    {
+      "company": "Akamai Technologies",
+      "title": "Product Management Intern",
+      "location": "Remote in USA",
+      "date": "2026-12-15",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "product match",
+        "Remote",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
