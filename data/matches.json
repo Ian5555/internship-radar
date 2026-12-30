@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:47:32.663152+00:00",
+  "generated_at": "2026-12-30T23:21:20.089744+00:00",
   "count": 120,
   "matches": [
     {
@@ -63,6 +63,23 @@
         "corporate it match",
         "DFW / North Texas",
         "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
+      "company": "United Airlines",
+      "title": "Digital Technology Intern",
+      "location": "Houston, TX, Chicago, IL",
+      "date": "2026-12-30",
+      "url": "https://united.wd108.myworkdayjobs.com/Direct_Apply/job/WHQ---Corporate-Support-Center-Willis-Tower/Intern---Digital-Technology--Summer-2027-_WHQ00026602",
+      "description": "Software",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 84,
+      "reasons": [
+        "corporate it match",
+        "Texas",
+        "Summer 2027",
+        "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
     },
@@ -350,40 +367,6 @@
       "category": "Qa Testing"
     },
     {
-      "company": "Copart",
-      "title": "Technology Product Analyst Intern",
-      "location": "Dallas, TX",
-      "date": "2026-12-15",
-      "url": "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Technology-Product-Analyst-Intern_JR113316",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Samsung",
-      "title": "Product Management Intern",
-      "location": "Plano, TX",
-      "date": "2026-12-15",
-      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "product match",
-        "DFW / North Texas",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
       "company": "Sanofi",
       "title": "Manufacturing Science and Technology Intern",
       "location": "Swiftwater, PA",
@@ -553,21 +536,6 @@
       "category": "Corporate It"
     },
     {
-      "company": "United Airlines",
-      "title": "Digital Technology Intern - Summer 2027",
-      "location": "Chicago, IL",
-      "date": "2026-09-01",
-      "url": "https://careers.united.com/us/en/job/WHQ00026602",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 54,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027"
-      ],
-      "category": "Corporate It"
-    },
-    {
       "company": "United Parcel Service",
       "title": "Information Technology Intern - Multiple Teams",
       "location": "Mahwah, NJ",
@@ -717,6 +685,23 @@
         "product match"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Copart",
+      "title": "Technology Product Analyst Intern",
+      "location": "Dallas, TX",
+      "date": "2026-12-07",
+      "url": "https://applyguy.ai/jobs?company=Copart&job=53da5b91-270e-44f9-a3af-fa3ddb79d49c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "Corning",
@@ -993,6 +978,23 @@
         "Summer 2027"
       ],
       "category": "Corporate It"
+    },
+    {
+      "company": "Samsung",
+      "title": "Product Management Intern",
+      "location": "Plano, TX",
+      "date": "2026-12-15",
+      "url": "https://sec.wd3.myworkdayjobs.com/Samsung_Careers/job/6625-Excellence-Way-Plano-TX-USA/Product-Management-Intern_R122859",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "product match",
+        "DFW / North Texas",
+        "recent: posted <=30 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     },
     {
       "company": "TD Bank",
@@ -1712,6 +1714,23 @@
       "category": "Qa Testing"
     },
     {
+      "company": "Muon Space",
+      "title": "Product Management Intern-Information Systems (Summer 2027)",
+      "location": "San Jose, CA",
+      "date": "2026-12-30",
+      "url": "https://applyguy.ai/jobs?company=Muon+Space&job=7352cd13-2893-49dc-85f4-2521645cd62c&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "description": "Product",
+      "source": "ApplyGuy 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
       "company": "NVIDIA",
       "title": "Industrial Automation and Simulation Intern, Omniverse Product Management - Summer 2027",
       "location": "Santa Clara, CA",
@@ -1797,17 +1816,34 @@
       "category": "Product"
     },
     {
-      "company": "Sec",
-      "title": "Product Management Intern",
-      "location": "6625 Excellence Way, TX",
-      "date": "2026-12-15",
-      "url": "https://applyguy.ai/jobs?company=Sec&job=c26a5ea8-e61b-46dd-8849-562d241cad60&utm_source=github&utm_medium=listing&utm_campaign=internships",
+      "company": "Salesforce",
+      "title": "Product Management Intern - Enterprise Security",
+      "location": "Seattle, WA, SF, Bellevue, WA",
+      "date": "2026-12-29",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 44,
+      "reasons": [
+        "product match",
+        "Summer 2027",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
+    },
+    {
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - Product Management, Enterprise Security",
+      "location": "California San Francisco",
+      "date": "2026-12-29",
+      "url": "https://applyguy.ai/jobs?company=Salesforce&job=1ed30b5e-8434-4cce-9093-8219a8fa4680&utm_source=github&utm_medium=listing&utm_campaign=internships",
       "description": "Product",
       "source": "ApplyGuy 2027 Internships",
       "score": 44,
       "reasons": [
         "product match",
-        "Texas",
+        "Summer 2027",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
@@ -1842,38 +1878,6 @@
       "reasons": [
         "product match",
         "Summer 2027",
-        "NEW: posted <=14 days",
-        "product secondary-lane penalty"
-      ],
-      "category": "Product"
-    },
-    {
-      "company": "Acuity",
-      "title": "Data & Business Analyst Intern",
-      "location": "Atlanta, GA",
-      "date": "2026-12-21",
-      "url": "https://careers.acuityinc.com/job/Atlanta-Intern-Data-&-Business-Analyst-GA-30309/1460535600/?ats=successfactors",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "analyst match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Analyst"
-    },
-    {
-      "company": "Akamai Technologies",
-      "title": "Product Management Intern",
-      "location": "Remote in USA",
-      "date": "2026-12-15",
-      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4888",
-      "description": "Product",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 42,
-      "reasons": [
-        "product match",
-        "Remote",
         "NEW: posted <=14 days",
         "product secondary-lane penalty"
       ],
