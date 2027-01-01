@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T20:32:50.694079+00:00",
+  "generated_at": "2027-01-01T20:52:30.564668+00:00",
   "count": 120,
   "matches": [
     {
@@ -365,22 +365,6 @@
         "recent: posted <=30 days"
       ],
       "category": "Qa Testing"
-    },
-    {
-      "company": "Sanofi",
-      "title": "Manufacturing Science and Technology Intern",
-      "location": "Swiftwater, PA",
-      "date": "2026-12-01",
-      "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
-      "description": "AI/ML/Data",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 58,
-      "reasons": [
-        "corporate it match",
-        "Summer 2027",
-        "recent: posted <=30 days"
-      ],
-      "category": "Corporate It"
     },
     {
       "company": "Citizens Financial Group",
@@ -997,6 +981,21 @@
       "category": "Product"
     },
     {
+      "company": "Sanofi",
+      "title": "Manufacturing Science and Technology Intern",
+      "location": "Swiftwater, PA",
+      "date": "2026-12-01",
+      "url": "https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Swiftwater-PA/XMLNAME-2027-Summer-Intern-Manufacturing-Science-and-Technology-Swiftwater-PA_R2861865-1",
+      "description": "AI/ML/Data",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 52,
+      "reasons": [
+        "corporate it match",
+        "Summer 2027"
+      ],
+      "category": "Corporate It"
+    },
+    {
       "company": "TD Bank",
       "title": "Technology Intern",
       "location": "Belfast, UK",
@@ -1232,21 +1231,6 @@
         "NEW: posted <=14 days"
       ],
       "category": "Corporate It"
-    },
-    {
-      "company": "Draper",
-      "title": "Contested Environment Integration & Test Intern",
-      "location": "Cambridge, MA",
-      "date": "2026-12-17",
-      "url": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Contested-Environment-Integration---Test-Intern_JR003275",
-      "description": "Hardware",
-      "source": "SimplifyJobs Summer 2027 Internships",
-      "score": 48,
-      "reasons": [
-        "qa testing match",
-        "NEW: posted <=14 days"
-      ],
-      "category": "Qa Testing"
     },
     {
       "company": "Element Biosciences",
@@ -1878,6 +1862,23 @@
         "NEW: posted <=14 days"
       ],
       "category": "Analyst"
+    },
+    {
+      "company": "ASTM International",
+      "title": "Product Management Intern",
+      "location": "Remote in USA",
+      "date": "2027-01-01",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
+      "description": "Product",
+      "source": "SimplifyJobs Summer 2027 Internships",
+      "score": 42,
+      "reasons": [
+        "product match",
+        "Remote",
+        "NEW: posted <=14 days",
+        "product secondary-lane penalty"
+      ],
+      "category": "Product"
     }
   ],
   "errors": []
